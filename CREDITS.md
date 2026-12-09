@@ -12,8 +12,8 @@ All images are in `web/img/`. They were cropped and resized for the page.
 | `lang-sas.webp` | Sasak weaving, Lombok | Photo by Rollan Budi, Wikimedia Commons: "Traditional sasak weaving.jpg" | CC BY-SA 2.0 |
 | `map.svg` | Stitched map of Indonesia, generated for this project | Country shapes from Natural Earth | Public domain |
 
-The CC BY-SA images stay under their own licences. The project licence does not
-apply to them.
+The CC BY-SA and public domain images stay under their own terms. The project's
+GPL licence covers the code, not these images.
 
 Data: NusaX (Winata et al., 2023) and NusaWrites (Cahyawijaya et al., 2023) in
 `data/external/`, under the terms of their original repositories.

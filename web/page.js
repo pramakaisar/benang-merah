@@ -64,7 +64,7 @@
     q5: 'Antarwiki, bolehkah Bali melihat tulisan Sulawesi Selatan tentang isu yang sama saat wikithonnya sendiri masih berjalan?',
     q6: 'Jika suatu saat entri dipakai melatih model bahasa, siapa yang memberi izin, dan apa yang kembali kepada penulis?',
     f1: 'Dibuat oleh Prama Kaisar sebagai bukti kerja untuk Mozilla Foundation Fellowship 2027, menjawab tantangan dari BASAibu Wiki. Ini proyek mandiri.',
-    f2: 'Kode: © 2026 Prama Kaisar. Setiap penggunaan atau penyebutan wajib mencantumkan nama Prama Kaisar. Kode akan dirilis dengan GPL-2.0-or-later, lisensi yang sama dengan MediaWiki, saat lamaran fellowship dikirim. Fon: Besley dan Atkinson Hyperlegible Next, keduanya berlisensi SIL Open Font License.',
+    f2: 'Kode: © 2026 Prama Kaisar, sumber terbuka dengan lisensi GPL-2.0-or-later, lisensi yang sama dengan MediaWiki. Fon: Besley dan Atkinson Hyperlegible Next, keduanya berlisensi SIL Open Font License.',
     f3: '<b>Sumber.</b> Proses dan angka wikithon: Laporan Tahunan BASAibu 2025; evaluasi akhir SMERU (2023); pemberitaan daerah tentang wikithon Bali Lestari, Wisya Wisata, Aguron-guron, dan Ngirangin Malanjaran. Uji bahasa: NusaX (Winata dkk., 2023). Model: multilingual-e5, LaBSE, BGE-M3. Tentang ringkasan yang menghilangkan suara minoritas: Small dkk. (2023); Zhu dkk. (2025).'
   };
   var EN = {};

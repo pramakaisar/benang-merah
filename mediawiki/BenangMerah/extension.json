@@ -2,6 +2,7 @@
 	"name": "BenangMerah",
 	"version": "0.1.0",
 	"author": "Prama Kaisar",
+	"license-name": "GPL-2.0-or-later",
 	"descriptionmsg": "benangmerah-desc",
 		"type": "specialpage",
 	"requires": { "MediaWiki": ">= 1.39" },
