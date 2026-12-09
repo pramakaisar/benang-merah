@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benang Merah: the common thread across wikithon entries</title>
+<meta name="description" content="A reader for MediaWiki that shows what wikithon entries in Balinese, Bugis, Makassarese, Banjar and Sasak have in common, and leaves the judging to people.">
+<link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css?v=8">
+<link rel="stylesheet" href="page.css?v=8">
+</head>
+<body class="bm-page">
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Benang Merah">Benang <span>Merah</span></a>
+  <nav aria-label="Page">
+    <a href="#reader" data-t="nav_reader">The reader</a>
+    <a href="#measured" data-t="nav_measured">What we measured</a>
+    <a href="#wiki" data-t="nav_wiki">Inside the wiki</a>
+    <a href="#questions" data-t="nav_questions">Open questions</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="en" aria-pressed="true">English</button>
+    <button data-lang="id" aria-pressed="false">Bahasa Indonesia</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 data-t="h1">Sixty-five young people wrote about waste, in five languages. What do they agree on?</h1>
+    <div class="hero-cols">
+      <p class="lede" data-t="lede">In Indonesian, <i lang="id">menarik benang merah</i> means to pull the red thread: to find what ties many things together. Benang Merah does that for wikithon entries. It lays entries in Balinese, Bugis, Makassarese, Banjar and Sasak side by side, shows which ideas come up in every region, and keeps the ones that come up only once. People name the groups and people do the judging.</p>
+      <div class="facts">
+        <p data-t="fact1">A wikithon in Bali draws 300 to 850 entries. Jurors read every one, often outside office hours. The policy brief that goes to government is then drafted from the winning entries.</p>
+        <p data-t="fact2">This reader is for the other entries too: what all of them say together, in the words they were written in.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reader" class="reader">
+    <div class="reader-head">
+      <div>
+        <h2 data-t="reader_h">One question, asked on four wikis</h2>
+        <ul class="questions" id="questions-list"></ul>
+      </div>
+      <aside class="sample">
+        <strong data-t="sample_h">These are sample entries</strong>
+        <p data-t="sample_p">The 65 entries were written for this demo, on questions BASAibu Wiki has asked in public. They are not real submissions. Their Balinese, Bugis, Makassarese and Banjar wording was checked against text written by native speakers; the Sasak could not be, and all of it still needs a native speaker's eye. The real wikis ask robots to stay out, so nothing was copied from them. Real entries belong to their writers and stay on the wiki until the community decides otherwise.</p>
+      </aside>
+    </div>
+    <div id="app"></div>
+  </section>
+
+  <section id="measured" class="prose">
+    <h2 data-t="m_h">What we measured before trusting a machine</h2>
+    <div class="cols">
+      <div>
+        <p data-t="m_p1">The test: take a sentence in one language. Out of 400 sentences in another language, can the method pick the one that means the same? The sentences come from NusaX, where native speakers translated the same 400 texts. Each number is the share of sentences matched correctly.</p>
+        <p data-t="m_p2">Three things stand out. Bugis is much harder than Balinese, Banjar or Javanese for every method. A small, widely used model matches a Bugis sentence to its Indonesian twin about one time in three. And on this test, simply counting shared letters does as well as or better than every neural model, because these translations share names and loanwords. Real entries on the same topic share far fewer words, so no single method can be trusted alone.</p>
+        <p data-t="m_p3">Makassarese and Sasak are in none of these tests, and no open translation model covers both. For those two languages the honest answer is that nobody has measured it yet. Doing that with speakers is part of the work.</p>
+      </div>
+      <div>
+        <div class="tablewrap"><table id="eval" aria-label="Share of sentences matched correctly"></table></div>
+        <p class="small" data-t="m_note">Measured on a laptop CPU with core/evaluate_languages.py. NusaX test set, 400 sentences per language. This test is easier than real entries, so read the numbers as a best case.</p>
+      </div>
+    </div>
+
+    <h3 data-t="how_h">So the reader leans on people in four places</h3>
+    <ol class="how">
+      <li><b data-t="how1_b">The bridge is the writer's own translation.</b> <span data-t="how1">Every wikithon entry already carries its writer's Indonesian and English versions. The machine compares those first, and the original text second. On the sample set, sorting by the original text alone placed 43 of 62 entries correctly. Sorting by the writer's own Indonesian version placed 56. No machine translation is shown anywhere.</span></li>
+      <li><b data-t="how2_b">People name the groups.</b> <span data-t="how2">On the first pass the machine only proposes drafts. A person merges them and writes one plain sentence per group. On the second pass the machine sorts every entry against those sentences. Of the 65 sample entries, 57 landed where their writer intended, 3 were held back as lone voices, 3 were misplaced but flagged for a person, and 2 were misplaced with no flag.</span></li>
+      <li><b data-t="how3_b">Doubt is shown, not hidden.</b> <span data-t="how3">A weak match is flagged for a person. An entry close to nothing stays a lone voice and is put early in the reading order.</span></li>
+      <li><b data-t="how4_b">A person's change always wins.</b> <span data-t="how4">Move an entry or rename a group and it is saved as a wiki revision with your name on it. The machine never moves it back.</span></li>
+    </ol>
+  </section>
+
+  <section id="wiki" class="prose">
+    <h2 data-t="w_h">It runs inside MediaWiki</h2>
+    <div class="cols">
+      <div>
+        <p data-t="w_p1">The reader above is the same code that runs as a MediaWiki extension. It adds one special page and one tag that can sit on any wikithon page. It needs no search server, no GPU and no outside AI service, because BASAibu's wikis run on ordinary hosting.</p>
+        <p data-t="w_p2">Groups and changes live in normal wiki pages. That means history, diffs, undo, watchlists and page protection work on day one, and the community's rules for who may edit apply here as well.</p>
+        <p data-t="w_p3">Entry text is read through the wiki's own API by a script the wiki's staff run. Nothing is sent to a third party.</p>
+        <pre><code>git clone &lt;this repository&gt;
+cd wiki-dev &amp;&amp; docker compose up -d &amp;&amp; ./setup.sh
+python core/fetch_wiki.py http://localhost:8765 data/from_wiki.json
+python core/build.py data/from_wiki.json out.json
+python core/push_wiki.py out.json "Waste 2026"</code></pre>
+      </div>
+      <figure>
+        <img src="img/in-mediawiki.png" alt="The Benang Merah reader running as Special:BenangMerah inside a MediaWiki site" loading="lazy">
+        <figcaption data-t="w_cap">Special:BenangMerah on a local MediaWiki 1.43. Each change to a group is a revision of an ordinary page.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="questions" class="prose">
+    <h2 data-t="q_h">Questions only the writers and readers can answer</h2>
+    <p class="wide" data-t="q_p">This demo shows what can be built. What should be built is for wikithon writers, staff and jurors to decide. These are the questions to work through with them.</p>
+    <ul class="qs">
+      <li data-t="q1">Should a writer see which group their entry was placed in before the jury does, and be able to say "that is not what I meant"?</li>
+      <li data-t="q2">Who may name or rename a group: staff, jurors, any logged-in writer?</li>
+      <li data-t="q3">Balinese has speech levels. Does a proposal written in refined Balinese mean something a plain one does not, and should a reader be told?</li>
+      <li data-t="q4">Should public votes appear next to a group, or would that turn reading into a popularity count?</li>
+      <li data-t="q5">Across wikis, should Bali see what South Sulawesi wrote on the same issue while its own wikithon is still open?</li>
+      <li data-t="q6">If entries ever help train a language model, who says yes, and what comes back to the writers?</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div>
+    <p data-t="f1">Built by Prama Kaisar as proof of work for the Mozilla Foundation Fellowship 2027, in answer to the challenge set by BASAibu Wiki. This is an independent project. BASAibu Wiki has not reviewed or endorsed it.</p>
+    <p data-t="f2">Code: © 2026 Prama Kaisar. Any use or mention must credit Prama Kaisar. It will be released under GPL-2.0-or-later, the same licence as MediaWiki, when the fellowship application is submitted. Fonts: Besley and Atkinson Hyperlegible Next, both under the SIL Open Font License.</p>
+  </div>
+  <div>
+    <p data-t="f3"><b>Sources.</b> Wikithon process and numbers: BASAibu Annual Report 2025; SMERU endline evaluation (2023); regional news reports of the Bali Lestari, Wisya Wisata, Aguron-guron and Ngirangin Malanjaran wikithons. Language test: NusaX (Winata et al., 2023). Models: multilingual-e5, LaBSE, BGE-M3. On summaries that lose minority views: Small et al. (2023); Zhu et al. (2025).</p>
+  </div>
+</footer>
+
+<script src="app.js?v=8"></script>
+<script src="page.js?v=8"></script>
+</body>
+</html>

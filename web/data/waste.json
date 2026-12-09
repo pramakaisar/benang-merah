@@ -1,0 +1,2581 @@
+{
+ "generated_by": "Benang Merah core/build.py",
+ "sample": true,
+ "pass": "sort",
+ "wikis": {
+  "bali": {
+   "name": "BASAibu Wiki Bali",
+   "region": "Bali",
+   "question": {
+    "id": "Bagaimanakah cara kita mengurangi jumlah sampah dalam aktivitas keagamaan?",
+    "en": "How can we reduce the amount of waste from religious activities?"
+   }
+  },
+  "sulsel": {
+   "name": "BASAibu Wiki Sulsel",
+   "region": "Sulawesi Selatan",
+   "question": {
+    "id": "Bagaimana caramu mengurangi sampah di lingkunganmu?",
+    "en": "How do you reduce waste in your neighbourhood?"
+   }
+  },
+  "kalsel": {
+   "name": "BASAibu Wiki Kalimantan",
+   "region": "Kalimantan Selatan",
+   "question": {
+    "id": "Bagaimana cara kita mengurangi sampah plastik di Banua?",
+    "en": "How can we reduce plastic waste in Banua (our homeland)?"
+   }
+  },
+  "ntb": {
+   "name": "BASAibu Wiki NTB",
+   "region": "Nusa Tenggara Barat",
+   "question": {
+    "id": "Bagaimana cara kita mengurangi sampah di gubuk dan tempat wisata?",
+    "en": "How can we reduce waste in our hamlets and tourist places?"
+   }
+  }
+ },
+ "method": {
+  "model": "BAAI/bge-m3",
+  "weights": {
+   "bridge": 0.7,
+   "original": 0.3
+  },
+  "lone_below": 0.08,
+  "check_below": 0.15
+ },
+ "themes": [
+  {
+   "id": "sort-and-make-value",
+   "name": {
+    "id": "Pilah sampah, jadikan bernilai",
+    "en": "Sort waste and make it worth something"
+   },
+   "description": {
+    "id": "Memilah sampah dan mengolahnya: bank sampah, kompos, sampah organik dijadikan pupuk, pakan, atau barang yang bernilai uang.",
+    "en": "Sort waste and process it: waste banks, compost, organic waste turned into fertiliser, animal feed or things that earn money."
+   },
+   "hint_words": [
+    "ogoh",
+    "sampah",
+    "pemuda",
+    "bunga",
+    "langgar",
+    "sisa"
+   ],
+   "entries": [
+    "bali-05",
+    "bali-06",
+    "kalsel-09",
+    "sulsel-15",
+    "ntb-11",
+    "sulsel-04",
+    "bali-22",
+    "bali-07",
+    "kalsel-08"
+   ],
+   "by_wiki": {
+    "bali": 4,
+    "sulsel": 2,
+    "kalsel": 2,
+    "ntb": 1
+   },
+   "by_lang": {
+    "ban": 4,
+    "bug": 1,
+    "mak": 1,
+    "bjn": 2,
+    "sas": 1
+   },
+   "fit": {
+    "bali-05": 0.321,
+    "bali-06": 0.261,
+    "bali-07": 0.117,
+    "bali-22": 0.138,
+    "sulsel-04": 0.151,
+    "sulsel-15": 0.238,
+    "kalsel-08": 0.112,
+    "kalsel-09": 0.258,
+    "ntb-11": 0.203
+   },
+   "check": [
+    "bali-07",
+    "bali-22",
+    "kalsel-08"
+   ]
+  },
+  {
+   "id": "custom-and-shame",
+   "name": {
+    "id": "Aturan adat, rasa malu, dan tokoh agama",
+    "en": "Customary rules, shame and religious teachers"
+   },
+   "description": {
+    "id": "Aturan adat, rasa malu, dan tokoh agama: perarem, awig-awig, awik-awik, siri', denda adat, musyawarah kampung, gotong royong, ceramah pemuka agama.",
+    "en": "Customary rules, a sense of shame and religious teachers: perarem, awig-awig, awik-awik, siri', customary fines, village deliberation, working together, sermons."
+   },
+   "hint_words": [
+    "awik",
+    "adat",
+    "malu",
+    "pacce",
+    "siri'",
+    "jalan"
+   ],
+   "entries": [
+    "ntb-04",
+    "sulsel-02",
+    "bali-08",
+    "bali-09",
+    "sulsel-03",
+    "sulsel-14",
+    "kalsel-13",
+    "ntb-05",
+    "ntb-07"
+   ],
+   "by_wiki": {
+    "bali": 2,
+    "sulsel": 3,
+    "kalsel": 1,
+    "ntb": 3
+   },
+   "by_lang": {
+    "ban": 2,
+    "bug": 2,
+    "mak": 1,
+    "bjn": 1,
+    "sas": 3
+   },
+   "fit": {
+    "bali-08": 0.28,
+    "bali-09": 0.224,
+    "sulsel-02": 0.301,
+    "sulsel-03": 0.163,
+    "sulsel-14": 0.138,
+    "kalsel-13": 0.13,
+    "ntb-04": 0.337,
+    "ntb-05": 0.128,
+    "ntb-07": 0.116
+   },
+   "check": [
+    "sulsel-14",
+    "kalsel-13",
+    "ntb-05",
+    "ntb-07"
+   ]
+  },
+  {
+   "id": "rivers-and-sea",
+   "name": {
+    "id": "Sungai, selokan, dan laut bukan tempat sampah",
+    "en": "Rivers, drains and the sea are not dumps"
+   },
+   "description": {
+    "id": "Berhenti membuang sampah ke sungai, selokan, dan laut karena menyebabkan banjir; membersihkan sungai dan pantai bersama.",
+    "en": "Stop throwing waste into rivers, drains and the sea because it causes floods; clean rivers and beaches together."
+   },
+   "hint_words": [
+    "sungai",
+    "sampah",
+    "banjir",
+    "hujan",
+    "membuang",
+    "penuh"
+   ],
+   "entries": [
+    "kalsel-04",
+    "bali-11",
+    "bali-12",
+    "sulsel-05",
+    "sulsel-11",
+    "ntb-10",
+    "kalsel-03",
+    "sulsel-12",
+    "kalsel-01"
+   ],
+   "by_wiki": {
+    "bali": 2,
+    "sulsel": 3,
+    "kalsel": 3,
+    "ntb": 1
+   },
+   "by_lang": {
+    "ban": 2,
+    "bug": 1,
+    "mak": 2,
+    "bjn": 3,
+    "sas": 1
+   },
+   "fit": {
+    "bali-11": 0.202,
+    "bali-12": 0.201,
+    "sulsel-05": 0.174,
+    "sulsel-11": 0.152,
+    "sulsel-12": 0.117,
+    "kalsel-01": 0.107,
+    "kalsel-03": 0.133,
+    "kalsel-04": 0.206,
+    "ntb-10": 0.148
+   },
+   "check": [
+    "sulsel-12",
+    "kalsel-01",
+    "kalsel-03",
+    "ntb-10"
+   ]
+  },
+  {
+   "id": "bring-your-own",
+   "name": {
+    "id": "Bawa wadah sendiri, kembali ke bahan alami",
+    "en": "Bring your own, go back to natural materials"
+   },
+   "description": {
+    "id": "Membawa wadah sendiri dan kembali ke bahan alami: tas, bakul, tumbler, daun pisang, piring dan gelas yang bisa dipakai lagi, sebagai pengganti plastik sekali pakai.",
+    "en": "Bring your own containers and return to natural materials: bags, baskets, tumblers, banana leaves, shared plates and glasses, in place of single-use plastic."
+   },
+   "hint_words": [
+    "gelas",
+    "plastik",
+    "pasar",
+    "purun",
+    "memakai",
+    "bakul"
+   ],
+   "entries": [
+    "ntb-06",
+    "sulsel-06",
+    "kalsel-05",
+    "bali-02",
+    "kalsel-07",
+    "kalsel-06",
+    "bali-04"
+   ],
+   "by_wiki": {
+    "bali": 2,
+    "sulsel": 1,
+    "kalsel": 3,
+    "ntb": 1
+   },
+   "by_lang": {
+    "ban": 2,
+    "bug": 1,
+    "bjn": 3,
+    "sas": 1
+   },
+   "fit": {
+    "bali-02": 0.224,
+    "bali-04": 0.119,
+    "sulsel-06": 0.247,
+    "kalsel-05": 0.232,
+    "kalsel-06": 0.161,
+    "kalsel-07": 0.185,
+    "ntb-06": 0.308
+   },
+   "check": [
+    "bali-04"
+   ]
+  },
+  {
+   "id": "government-services",
+   "name": {
+    "id": "Pemerintah harus menyediakan layanan angkut dan olah",
+    "en": "Government must provide collection and processing"
+   },
+   "description": {
+    "id": "Pemerintah harus menyediakan layanan: TPA sudah penuh, perlu tempat pengolahan di tiap kecamatan, truk, tong sampah, TPS yang dekat, dan jadwal angkut.",
+    "en": "Government must provide services: landfills are full, every district needs a processing site, trucks, bins, nearby collection points and a pickup schedule."
+   },
+   "hint_words": [
+    "pemerintah",
+    "sampah",
+    "penuh",
+    "kecamatan",
+    "pengolahan",
+    "menumpuk"
+   ],
+   "entries": [
+    "bali-13",
+    "sulsel-13",
+    "kalsel-10",
+    "ntb-09",
+    "kalsel-11",
+    "sulsel-07"
+   ],
+   "by_wiki": {
+    "bali": 1,
+    "sulsel": 2,
+    "kalsel": 2,
+    "ntb": 1
+   },
+   "by_lang": {
+    "ban": 1,
+    "bug": 1,
+    "mak": 1,
+    "bjn": 2,
+    "sas": 1
+   },
+   "fit": {
+    "bali-13": 0.512,
+    "sulsel-07": 0.232,
+    "sulsel-13": 0.437,
+    "kalsel-10": 0.386,
+    "kalsel-11": 0.264,
+    "ntb-09": 0.361
+   },
+   "check": []
+  },
+  {
+   "id": "teach-in-our-language",
+   "name": {
+    "id": "Ajari anak-anak, dengan bahasa daerah",
+    "en": "Teach children, in the local language"
+   },
+   "description": {
+    "id": "Mengajari anak-anak di sekolah dan di rumah, serta kampanye lewat video dan media sosial, dengan bahasa daerah.",
+    "en": "Teach children at school and at home, and campaign through video and social media, in the local language."
+   },
+   "hint_words": [
+    "anak",
+    "tentang",
+    "guru",
+    "sasak",
+    "berbahasa",
+    "sekolah"
+   ],
+   "entries": [
+    "bali-16",
+    "kalsel-12",
+    "sulsel-08",
+    "ntb-12",
+    "bali-15",
+    "bali-20"
+   ],
+   "by_wiki": {
+    "bali": 3,
+    "sulsel": 1,
+    "kalsel": 1,
+    "ntb": 1
+   },
+   "by_lang": {
+    "ban": 3,
+    "bug": 1,
+    "bjn": 1,
+    "sas": 1
+   },
+   "fit": {
+    "bali-15": 0.201,
+    "bali-16": 0.327,
+    "bali-20": 0.109,
+    "sulsel-08": 0.24,
+    "kalsel-12": 0.281,
+    "ntb-12": 0.233
+   },
+   "check": [
+    "bali-20"
+   ]
+  },
+  {
+   "id": "producers",
+   "name": {
+    "id": "Pembuat plastik harus ikut bertanggung jawab",
+    "en": "The makers of plastic must share responsibility"
+   },
+   "description": {
+    "id": "Perusahaan dan pabrik pembuat kemasan plastik harus bertanggung jawab, bukan hanya warga yang disalahkan.",
+    "en": "Companies and factories that make plastic packaging must take responsibility, not only residents who get the blame."
+   },
+   "hint_words": [
+    "perusahaan",
+    "disalahkan",
+    "pabrik",
+    "siapa",
+    "membuat",
+    "plastik"
+   ],
+   "entries": [
+    "bali-18",
+    "sulsel-16",
+    "ntb-13"
+   ],
+   "by_wiki": {
+    "bali": 1,
+    "sulsel": 1,
+    "ntb": 1
+   },
+   "by_lang": {
+    "ban": 1,
+    "mak": 1,
+    "sas": 1
+   },
+   "fit": {
+    "bali-18": 0.543,
+    "sulsel-16": 0.533,
+    "ntb-13": 0.127
+   },
+   "check": [
+    "ntb-13"
+   ]
+  },
+  {
+   "id": "stop-burning",
+   "name": {
+    "id": "Berhenti membakar sampah",
+    "en": "Stop burning trash"
+   },
+   "description": {
+    "id": "Berhenti membakar sampah karena asapnya membuat anak-anak sakit dan sesak napas.",
+    "en": "Stop burning trash because the smoke makes children sick and short of breath."
+   },
+   "hint_words": [
+    "membakar",
+    "anak",
+    "sampah",
+    "asapnya",
+    "rumahnya",
+    "kampung"
+   ],
+   "entries": [
+    "sulsel-01",
+    "sulsel-09",
+    "sulsel-10",
+    "ntb-08"
+   ],
+   "by_wiki": {
+    "sulsel": 3,
+    "ntb": 1
+   },
+   "by_lang": {
+    "bug": 1,
+    "mak": 2,
+    "sas": 1
+   },
+   "fit": {
+    "sulsel-01": 0.46,
+    "sulsel-09": 0.386,
+    "sulsel-10": 0.371,
+    "ntb-08": 0.332
+   },
+   "check": []
+  },
+  {
+   "id": "visitors",
+   "name": {
+    "id": "Sampah dari wisatawan dan tempat wisata",
+    "en": "Waste from visitors and tourist places"
+   },
+   "description": {
+    "id": "Sampah dari wisatawan dan tempat wisata: tamu, hotel, pendaki, pemandu wisata, biaya kebersihan.",
+    "en": "Waste from visitors and tourist places: guests, hotels, hikers, tour guides, cleaning fees."
+   },
+   "hint_words": [
+    "sampahnya",
+    "tamu",
+    "pendaki",
+    "sebelum",
+    "masuk",
+    "bungkus"
+   ],
+   "entries": [
+    "ntb-03",
+    "ntb-01",
+    "bali-17",
+    "ntb-02"
+   ],
+   "by_wiki": {
+    "bali": 1,
+    "ntb": 3
+   },
+   "by_lang": {
+    "ban": 1,
+    "sas": 3
+   },
+   "fit": {
+    "bali-17": 0.226,
+    "ntb-01": 0.233,
+    "ntb-02": 0.136,
+    "ntb-03": 0.236
+   },
+   "check": [
+    "ntb-02"
+   ]
+  },
+  {
+   "id": "small-sellers",
+   "name": {
+    "id": "Pedagang kecil butuh bantuan sebelum larangan",
+    "en": "Small sellers need help before any ban"
+   },
+   "description": {
+    "id": "Pedagang kecil tidak mampu mengganti plastik karena bahan lain mahal; minta bantuan sebelum ada larangan.",
+    "en": "Small sellers cannot afford to replace plastic because other materials cost more; they ask for support before a ban."
+   },
+   "hint_words": [
+    "pedagang",
+    "plastik",
+    "murah",
+    "pisang",
+    "daun",
+    "dilarang"
+   ],
+   "entries": [
+    "bali-19",
+    "kalsel-14",
+    "bali-03",
+    "kalsel-02"
+   ],
+   "by_wiki": {
+    "bali": 2,
+    "kalsel": 2
+   },
+   "by_lang": {
+    "ban": 2,
+    "bjn": 2
+   },
+   "fit": {
+    "bali-03": 0.302,
+    "bali-19": 0.479,
+    "kalsel-02": 0.212,
+    "kalsel-14": 0.475
+   },
+   "check": []
+  }
+ ],
+ "lone": [
+  "bali-01",
+  "bali-10",
+  "bali-14",
+  "bali-21"
+ ],
+ "entries": [
+  {
+   "id": "bali-01",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "Luh_Sari07",
+   "title": "Sokasi, Sampunang Kresek",
+   "text": "Yening ngaturang canang ka pura, sampunang nganggen tas kresek. Titiang ngajak semeton sareng sami makta sokasi utawi keben saking jumah. Sokasi punika prasida kaanggen malih, nenten dados luu ring pura.",
+   "text_id": "Kalau menghaturkan canang ke pura, jangan pakai tas kresek. Saya mengajak semua orang membawa sokasi atau keben dari rumah. Sokasi bisa dipakai lagi dan tidak menjadi sampah di pura.",
+   "text_en": "When bringing canang offerings to the temple, do not use plastic bags. I invite everyone to bring a sokasi or keben basket from home. A sokasi can be used again and does not become waste at the temple.",
+   "page": null,
+   "theme": null,
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-06",
+     "closeness": 0.238
+    },
+    {
+     "id": "ntb-05",
+     "closeness": 0.143
+    },
+    {
+     "id": "kalsel-07",
+     "closeness": 0.116
+    }
+   ]
+  },
+  {
+   "id": "bali-02",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "gedeardana",
+   "title": "Tumbler ring Piodalan",
+   "text": "Ri kala piodalan, akeh pisan botol plastik toya inum sane kakutang. Becik yening pangempon pura nyiagayang galon miwah gelas, tur pamedek makta tumbler soang-soang.",
+   "text_id": "Saat piodalan, banyak sekali botol plastik air minum yang dibuang. Sebaiknya pengurus pura menyediakan galon dan gelas, dan umat membawa tumbler masing-masing.",
+   "text_en": "During temple anniversaries, so many plastic water bottles are thrown away. Temple caretakers should provide water gallons and glasses, and worshippers should bring their own tumblers.",
+   "page": null,
+   "theme": "bring-your-own",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-05",
+     "closeness": 0.303
+    },
+    {
+     "id": "ntb-07",
+     "closeness": 0.248
+    },
+    {
+     "id": "ntb-06",
+     "closeness": 0.239
+    }
+   ]
+  },
+  {
+   "id": "bali-03",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "dayu.mirah",
+   "title": "Banten Nenten Mabungkus Plastik",
+   "text": "Dagang banten ring peken sering mungkus canang nganggen plastik. Titiang nunas mangda dagang nganggen don biu utawi ingka. Sane numbas taler patut nolak plastik.",
+   "text_id": "Pedagang banten di pasar sering membungkus canang dengan plastik. Saya mohon pedagang memakai daun pisang atau ingka (piring lidi). Pembeli juga harus menolak plastik.",
+   "text_en": "Offering sellers at the market often wrap canang in plastic. I ask sellers to use banana leaves or ingka (palm-rib plates). Buyers should refuse plastic too.",
+   "page": null,
+   "theme": "small-sellers",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-06",
+     "closeness": 0.415
+    },
+    {
+     "id": "kalsel-14",
+     "closeness": 0.415
+    },
+    {
+     "id": "kalsel-02",
+     "closeness": 0.259
+    }
+   ]
+  },
+  {
+   "id": "bali-04",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "komang_yowana",
+   "title": "Jaja Banten Tanpa Plastik",
+   "text": "Jaja miwah woh-wohan ring banten mangkin akehan mabungkus plastik pabrik. Ngiring mawali nganggen jaja Bali sane kakaryanin jumah. Luu plastik ring pura pastika ngurangang.",
+   "text_id": "Jajan dan buah di banten sekarang kebanyakan berbungkus plastik pabrik. Mari kembali memakai jajan Bali buatan rumah. Sampah plastik di pura pasti berkurang.",
+   "text_en": "Snacks and fruit in offerings now mostly come in factory plastic. Let us go back to home-made Balinese cakes. Plastic waste at temples will surely go down.",
+   "page": null,
+   "theme": "bring-your-own",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-06",
+     "closeness": 0.346
+    },
+    {
+     "id": "kalsel-07",
+     "closeness": 0.238
+    },
+    {
+     "id": "kalsel-14",
+     "closeness": 0.218
+    }
+   ]
+  },
+  {
+   "id": "bali-05",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "wayan_teba",
+   "title": "Teba Modern ring Pura",
+   "text": "Luu upakara akehan organik: bunga, busung, don. Becik yening sabilang pura madue teba modern, bolong kompos. Canang sane sampun layu kagenahang irika, dados pupuk anggen taman pura.",
+   "text_id": "Sampah upacara kebanyakan organik: bunga, janur, daun. Sebaiknya setiap pura punya teba modern, lubang kompos. Canang yang sudah layu dimasukkan ke sana, jadi pupuk untuk taman pura.",
+   "text_en": "Ceremony waste is mostly organic: flowers, young coconut leaves, leaves. Every temple should have a teba modern, a compost pit. Wilted canang go in there and become fertiliser for the temple garden.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-11",
+     "closeness": 0.102
+    },
+    {
+     "id": "ntb-07",
+     "closeness": 0.08
+    },
+    {
+     "id": "kalsel-07",
+     "closeness": 0.077
+    }
+   ]
+  },
+  {
+   "id": "bali-06",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "putu.asih",
+   "title": "Milah Luu Sadurung Mapamit",
+   "text": "Sasampun muspa, pamedek patut milah luu: bunga ring genah organik, dupa miwah plastik ring genah lianan. Yowana prasida ngayah nyaga genah luu punika.",
+   "text_id": "Setelah sembahyang, umat harus memilah sampah: bunga di tempat organik, dupa dan plastik di tempat lain. Pemuda bisa ngayah (bekerja sukarela) menjaga tempat sampah itu.",
+   "text_en": "After praying, worshippers should sort their waste: flowers in the organic bin, incense and plastic in another. Youth can ngayah (volunteer) to look after the bins.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-11",
+     "closeness": 0.116
+    },
+    {
+     "id": "sulsel-08",
+     "closeness": 0.116
+    },
+    {
+     "id": "kalsel-09",
+     "closeness": 0.086
+    }
+   ]
+  },
+  {
+   "id": "bali-07",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "ketut_eco",
+   "title": "Bunga Lungsuran Dados Dupa",
+   "text": "Bunga lungsuran sampunang kakutang ka tukad. Ring desan titiange, sekaa teruna ngumpulang bunga punika, kajemuh, raris kakaryanin dupa. Luu ngurangang, yowana polih pikolih.",
+   "text_id": "Bunga bekas persembahan jangan dibuang ke sungai. Di desa saya, sekaa teruna (kelompok pemuda) mengumpulkan bunga itu, dijemur, lalu dibuat dupa. Sampah berkurang, pemuda dapat penghasilan.",
+   "text_en": "Do not throw used offering flowers into the river. In my village the sekaa teruna (youth group) collect the flowers, dry them and make incense. Less waste, and the youth earn some income.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-11",
+     "closeness": 0.309
+    },
+    {
+     "id": "kalsel-04",
+     "closeness": 0.139
+    },
+    {
+     "id": "ntb-04",
+     "closeness": 0.08
+    }
+   ]
+  },
+  {
+   "id": "bali-08",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "nyoman_adat",
+   "title": "Perarem Indik Luu",
+   "text": "Desa adat patut ngaryanin perarem indik luu upakara. Sapa sira sane ngutang plastik ring wewidangan pura keni danda, upami nanem taru. Awig-awig kapiandel olih krama, lebih ring aturan pemerintah.",
+   "text_id": "Desa adat harus membuat perarem (aturan adat) tentang sampah upacara. Siapa pun yang membuang plastik di kawasan pura kena denda, misalnya menanam pohon. Awig-awig lebih dipatuhi warga daripada aturan pemerintah.",
+   "text_en": "Customary villages should make a perarem (customary rule) on ceremony waste. Anyone who dumps plastic in the temple area is fined, for example by planting a tree. People follow awig-awig more than government rules.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-04",
+     "closeness": 0.279
+    },
+    {
+     "id": "ntb-06",
+     "closeness": 0.176
+    },
+    {
+     "id": "sulsel-03",
+     "closeness": 0.068
+    }
+   ]
+  },
+  {
+   "id": "bali-09",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "made.pecalang",
+   "title": "Pecalang Luu",
+   "text": "Pecalang nenten ja wantah nyaga margi. Ri kala karya ageng, pecalang prasida nureksain pamedek sane makta kresek tur ngicenin tas kain. Krama pacang lek yening katureksain.",
+   "text_id": "Pecalang tidak hanya menjaga jalan. Saat upacara besar, pecalang bisa memeriksa umat yang membawa kresek dan memberi tas kain. Warga akan malu kalau diperiksa.",
+   "text_en": "Pecalang (customary guards) do more than guard the road. At big ceremonies they can check worshippers carrying plastic bags and hand out cloth bags. People will feel ashamed when checked.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-06",
+     "closeness": 0.205
+    },
+    {
+     "id": "ntb-07",
+     "closeness": 0.181
+    },
+    {
+     "id": "ntb-04",
+     "closeness": 0.078
+    }
+   ]
+  },
+  {
+   "id": "bali-10",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "ayu_trihita",
+   "title": "Tri Hita Karana Nenten Wantah Slogan",
+   "text": "Iraga sering nyambat Tri Hita Karana, nanging palemahan pura kantun daki. Pura punika genah suci. Ngutang luu ring pura pateh sakadi ngletehin genah suci. Sulinggih patut nguningayang puniki ring dharma wacana.",
+   "text_id": "Kita sering menyebut Tri Hita Karana, tetapi lingkungan pura masih kotor. Pura itu tempat suci. Membuang sampah di pura sama dengan mengotori tempat suci. Pendeta perlu menyampaikan ini dalam dharma wacana.",
+   "text_en": "We often talk about Tri Hita Karana, yet temple grounds are still dirty. A temple is a holy place. Leaving waste there is the same as defiling it. Priests should say this in their dharma wacana sermons.",
+   "page": null,
+   "theme": null,
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-05",
+     "closeness": 0.253
+    },
+    {
+     "id": "sulsel-02",
+     "closeness": 0.213
+    },
+    {
+     "id": "ntb-02",
+     "closeness": 0.19
+    }
+   ]
+  },
+  {
+   "id": "bali-11",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "kadek_segara",
+   "title": "Melasti Tanpa Luu ring Pasisi",
+   "text": "Sasampun melasti, pasisi akeh madaging luu banten miwah plastik. Segara punika genah nyuciang, sampunang kadadosang genah luu. Sabilang banjar patut makta malih luunnyane budal.",
+   "text_id": "Setelah melasti, pantai penuh sampah banten dan plastik. Laut adalah tempat penyucian, jangan dijadikan tempat sampah. Setiap banjar harus membawa pulang sampahnya.",
+   "text_en": "After the melasti procession, the beach is full of offering waste and plastic. The sea is a place of purification, not a dump. Every banjar should carry its own waste home.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-12",
+     "closeness": 0.232
+    },
+    {
+     "id": "kalsel-01",
+     "closeness": 0.23
+    },
+    {
+     "id": "ntb-01",
+     "closeness": 0.216
+    }
+   ]
+  },
+  {
+   "id": "bali-12",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "gusti.tukad",
+   "title": "Tukad Boya Genah Luu",
+   "text": "Akeh krama kantun ngutang lungsuran miwah kresek ka tukad. Ri kala sabeh, tukad mampet tur blabar. Titiang nunas pemerintah masang jaring luu ring tukad miwah yowana mareresik sabilang sasih.",
+   "text_id": "Banyak warga masih membuang bekas persembahan dan kresek ke sungai. Saat hujan, sungai tersumbat dan banjir. Saya mohon pemerintah memasang jaring sampah di sungai dan pemuda bersih-bersih tiap bulan.",
+   "text_en": "Many people still throw used offerings and plastic bags into the river. When it rains the river clogs and floods. I ask the government to install trash nets in rivers and youth to clean up every month.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-03",
+     "closeness": 0.347
+    },
+    {
+     "id": "kalsel-04",
+     "closeness": 0.273
+    },
+    {
+     "id": "sulsel-07",
+     "closeness": 0.159
+    }
+   ]
+  },
+  {
+   "id": "bali-13",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "agus_suwung",
+   "title": "TPA Suwung Sampun Bek",
+   "text": "TPA Suwung sampun bek. Yening luu upakara kantun kakirim makasami ka TPA, nenten pacang puput. Pemerintah patut ngwangun TPS3R ring sabilang desa tur ngangkut luu manut jadwal.",
+   "text_id": "TPA Suwung sudah penuh. Kalau sampah upacara masih dikirim semua ke TPA, tidak akan selesai. Pemerintah harus membangun TPS3R di setiap desa dan mengangkut sampah sesuai jadwal.",
+   "text_en": "The Suwung landfill is already full. If all ceremony waste still goes to the landfill, this will never end. The government must build a TPS3R sorting station in every village and collect waste on schedule.",
+   "page": null,
+   "theme": "government-services",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-13",
+     "closeness": 0.444
+    },
+    {
+     "id": "kalsel-10",
+     "closeness": 0.441
+    },
+    {
+     "id": "ntb-09",
+     "closeness": 0.364
+    }
+   ]
+  },
+  {
+   "id": "bali-14",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "sri_karya",
+   "title": "Tong Luu Kirang ring Pura Ageng",
+   "text": "Ring pura ageng, tong luu wantah kidik tur gelis bek. Pamedek bingung ring dija ngutang luu. Titiang nunas tong luu kawewehin, madaging tulisan basa Bali, tur kaangkut ping kalih awai ri kala karya.",
+   "text_id": "Di pura besar, tong sampah hanya sedikit dan cepat penuh. Umat bingung membuang sampah di mana. Saya mohon tong sampah ditambah, diberi tulisan bahasa Bali, dan diangkut dua kali sehari saat upacara.",
+   "text_en": "At big temples there are only a few bins and they fill fast. Worshippers do not know where to put waste. Please add bins, label them in Balinese, and empty them twice a day during ceremonies.",
+   "page": null,
+   "theme": null,
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-08",
+     "closeness": 0.116
+    },
+    {
+     "id": "kalsel-13",
+     "closeness": 0.086
+    },
+    {
+     "id": "sulsel-14",
+     "closeness": 0.079
+    }
+   ]
+  },
+  {
+   "id": "bali-15",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "yuni_konten",
+   "title": "Konten Basa Bali Indik Luu",
+   "text": "Yowana mangkin akehan mabalih TikTok. Ngiring ngaryanin video bawak mabasa Bali indik carane makta banten tanpa plastik. Yening artis Bali sareng, pastika akeh sane nuutin.",
+   "text_id": "Pemuda sekarang kebanyakan menonton TikTok. Mari membuat video pendek berbahasa Bali tentang cara membawa banten tanpa plastik. Kalau artis Bali ikut, pasti banyak yang meniru.",
+   "text_en": "Young people now mostly watch TikTok. Let us make short videos in Balinese on how to carry offerings without plastic. If Balinese artists join, many will follow.",
+   "page": null,
+   "theme": "teach-in-our-language",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-14",
+     "closeness": 0.18
+    },
+    {
+     "id": "kalsel-07",
+     "closeness": 0.179
+    },
+    {
+     "id": "ntb-13",
+     "closeness": 0.13
+    }
+   ]
+  },
+  {
+   "id": "bali-16",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "guru_okta",
+   "title": "Ajahin ring Pasraman",
+   "text": "Alit-alite patut kaajahin saking alit. Ring pasraman miwah sekolah, guru prasida ngajahin ngaryanin canang nganggen bahan alami tur milah luu. Kebiasaan becik kakawitin saking jumah.",
+   "text_id": "Anak-anak harus diajari sejak kecil. Di pasraman dan sekolah, guru bisa mengajari membuat canang dari bahan alami dan memilah sampah. Kebiasaan baik dimulai dari rumah.",
+   "text_en": "Children should be taught from a young age. In pasraman (religious classes) and schools, teachers can show how to make canang from natural materials and how to sort waste. Good habits start at home.",
+   "page": null,
+   "theme": "teach-in-our-language",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-08",
+     "closeness": 0.583
+    },
+    {
+     "id": "ntb-12",
+     "closeness": 0.296
+    },
+    {
+     "id": "kalsel-12",
+     "closeness": 0.246
+    }
+   ]
+  },
+  {
+   "id": "bali-17",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "bli_guide",
+   "title": "Tamiu Taler Patut Nuutin",
+   "text": "Tamiu sane rauh ka pura sering makta botol plastik miwah bungkus jaja. Pemandu wisata patut nguningayang aturan pura sadurung ngranjing. Tiket ngranjing prasida madaging jinah kebersihan.",
+   "text_id": "Tamu yang datang ke pura sering membawa botol plastik dan bungkus makanan. Pemandu wisata harus menyampaikan aturan pura sebelum masuk. Tiket masuk bisa memuat biaya kebersihan.",
+   "text_en": "Visitors to temples often bring plastic bottles and snack wrappers. Tour guides must explain temple rules before entry. The entrance ticket could include a cleaning fee.",
+   "page": null,
+   "theme": "visitors",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-01",
+     "closeness": 0.156
+    },
+    {
+     "id": "kalsel-14",
+     "closeness": 0.12
+    },
+    {
+     "id": "kalsel-02",
+     "closeness": 0.093
+    }
+   ]
+  },
+  {
+   "id": "bali-18",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "wira_kritis",
+   "title": "Sampunang Wantah Nyalahang Krama",
+   "text": "Krama setata kasalahang. Nanging sapa sane ngaryanin plastik? Pabrik jaja miwah toya inum patut nampi malih bungkusnyane. Pemerintah patut ngwajibang pabrik nyiagayang genah ngisinin malih.",
+   "text_id": "Warga selalu disalahkan. Tetapi siapa yang membuat plastik? Pabrik makanan dan air minum harus menerima kembali kemasannya. Pemerintah harus mewajibkan pabrik menyediakan tempat isi ulang.",
+   "text_en": "Residents always get the blame. But who makes the plastic? Snack and bottled water companies should take back their packaging. The government should require them to provide refill points.",
+   "page": null,
+   "theme": "producers",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-16",
+     "closeness": 0.496
+    },
+    {
+     "id": "kalsel-05",
+     "closeness": 0.197
+    },
+    {
+     "id": "kalsel-14",
+     "closeness": 0.129
+    }
+   ]
+  },
+  {
+   "id": "bali-19",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "men_dagang",
+   "title": "Dagang Alit Nenten Mrasidayang",
+   "text": "Titiang dagang canang. Don biu miwah busung mangkin mael, plastik mudah. Yening plastik kalarang, dagang alit sakadi titiang sane pinih sengsara. Nunas bantuan dumun, wawu larangan.",
+   "text_id": "Saya pedagang canang. Daun pisang dan janur sekarang mahal, plastik murah. Kalau plastik dilarang, pedagang kecil seperti saya yang paling susah. Mohon bantuan dulu, baru larangan.",
+   "text_en": "I sell canang. Banana leaves and young coconut leaves are now expensive, plastic is cheap. If plastic is banned, small sellers like me suffer most. Please give support first, then the ban.",
+   "page": null,
+   "theme": "small-sellers",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-14",
+     "closeness": 0.616
+    },
+    {
+     "id": "kalsel-06",
+     "closeness": 0.321
+    },
+    {
+     "id": "kalsel-02",
+     "closeness": 0.318
+    }
+   ]
+  },
+  {
+   "id": "bali-20",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "tuli_bali",
+   "title": "Papan Luu Antuk Sane Tuli",
+   "text": "Titiang tuli. Pengumuman indik luu ring pura setata nganggen pengeras suara, titiang nenten uning. Nunas mangda wenten gambar miwah tulisan sane jelas ring sabilang genah luu.",
+   "text_id": "Saya tuli. Pengumuman tentang sampah di pura selalu lewat pengeras suara, saya tidak tahu. Mohon ada gambar dan tulisan yang jelas di setiap tempat sampah.",
+   "text_en": "I am deaf. Announcements about waste at the temple always come over loudspeakers, so I miss them. Please put clear pictures and text on every bin.",
+   "page": null,
+   "theme": "teach-in-our-language",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-11",
+     "closeness": 0.134
+    },
+    {
+     "id": "sulsel-02",
+     "closeness": 0.076
+    },
+    {
+     "id": "sulsel-10",
+     "closeness": 0.07
+    }
+   ]
+  },
+  {
+   "id": "bali-21",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "pemulung_dps",
+   "title": "Pemulung Taler Krama",
+   "text": "Bapan titiange pemulung. Ipun sane ngumpulang botol sasampun karya, nanging sering katundung saking wewidangan pura. Yening pemulung kaicen genah miwah rompi, luu plastik gelis telas.",
+   "text_id": "Ayah saya pemulung. Dialah yang mengumpulkan botol setelah upacara, tetapi sering diusir dari kawasan pura. Kalau pemulung diberi tempat dan rompi, sampah plastik cepat habis.",
+   "text_en": "My father is a waste picker. He is the one who collects bottles after ceremonies, yet he is often chased from the temple area. If waste pickers get a place and a vest, plastic waste would clear fast.",
+   "page": null,
+   "theme": null,
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-13",
+     "closeness": 0.193
+    },
+    {
+     "id": "ntb-06",
+     "closeness": 0.14
+    },
+    {
+     "id": "sulsel-11",
+     "closeness": 0.108
+    }
+   ]
+  },
+  {
+   "id": "bali-22",
+   "wiki": "bali",
+   "lang": "ban",
+   "user": "tu_de_kompos",
+   "title": "Luu Ogoh-ogoh",
+   "text": "Sasampun pangrupukan, ogoh-ogoh akeh sane kakutang ring sisin margi. Becik yening ogoh-ogoh kakaryanin antuk tiing miwah kertas, nenten gabus. Sasampun puput, tiingnyane prasida kaanggen malih.",
+   "text_id": "Setelah pengerupukan, banyak ogoh-ogoh dibuang di pinggir jalan. Sebaiknya ogoh-ogoh dibuat dari bambu dan kertas, bukan styrofoam. Setelah selesai, bambunya bisa dipakai lagi.",
+   "text_en": "After the pengerupukan parade, many ogoh-ogoh effigies are dumped by the road. They should be made of bamboo and paper, not styrofoam. Afterwards the bamboo can be used again.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-10",
+     "closeness": 0.114
+    },
+    {
+     "id": "ntb-11",
+     "closeness": 0.107
+    },
+    {
+     "id": "kalsel-09",
+     "closeness": 0.101
+    }
+   ]
+  },
+  {
+   "id": "sulsel-01",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "andi_tenri",
+   "title": "Aja' Mutunui Roppo'e",
+   "text": "Maega tau ri kampongku mattunu roppo ri monri bolana. Rumpunna napakasolang nappase'na ana'-ana'e. Aja'na tattunu roppo. Pammarentae parellu mala roppo'e esso-esso.",
+   "text_id": "Banyak orang di kampung saya membakar sampah di belakang rumahnya. Asapnya merusak pernapasan anak-anak. Jangan lagi membakar sampah. Pemerintah perlu mengangkut sampah setiap hari.",
+   "text_en": "Many people in my village burn trash behind their houses. The smoke harms children's breathing. Let us stop burning trash. The government needs to collect waste every day.",
+   "page": null,
+   "theme": "stop-burning",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-09",
+     "closeness": 0.573
+    },
+    {
+     "id": "ntb-08",
+     "closeness": 0.52
+    },
+    {
+     "id": "sulsel-10",
+     "closeness": 0.405
+    }
+   ]
+  },
+  {
+   "id": "sulsel-02",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "la_baso",
+   "title": "Siri' Narekko Makkabbuang Roppo",
+   "text": "Tau ogi'e engka siri'na. Masiri'ki' narekko macarepa bolata, nasaba aga de' tamasiri' narekko macarepa kampongta? Makkabbuang roppo ri laleng, iyanaritu de' gaga siri'na. Sipakainge'ki'.",
+   "text_id": "Orang Bugis punya siri' (rasa malu dan harga diri). Kita malu kalau rumah kita kotor, lalu mengapa tidak malu kalau kampung kita kotor? Membuang sampah di jalan berarti tidak punya siri'. Mari saling mengingatkan.",
+   "text_en": "Bugis people have siri' (shame and honour). We feel shame when our house is dirty, so why not when our village is dirty? Throwing trash on the road means having no siri'. Let us remind each other.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-14",
+     "closeness": 0.298
+    },
+    {
+     "id": "bali-10",
+     "closeness": 0.213
+    },
+    {
+     "id": "ntb-04",
+     "closeness": 0.199
+    }
+   ]
+  },
+  {
+   "id": "sulsel-03",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "besse_wajo",
+   "title": "Tudang Sipulung untuk Roppo",
+   "text": "Riolo, tomatoatta tudang sipulung narekko engka masala ri kampong'e. Makkokkoe, parellu si tudang sipulung untuk roppo. Tau kampong'e muto mappettu, tennia pammarentae bawang.",
+   "text_id": "Dahulu, orang tua kita tudang sipulung (duduk bermusyawarah) kalau ada masalah di kampung. Sekarang, perlu lagi tudang sipulung untuk sampah. Warga kampung sendiri yang memutuskan, bukan hanya pemerintah.",
+   "text_en": "In the past our elders held tudang sipulung (sitting together to deliberate) when the village had a problem. Now we need tudang sipulung on waste. The villagers themselves should decide, not only the government.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-09",
+     "closeness": 0.192
+    },
+    {
+     "id": "ntb-08",
+     "closeness": 0.148
+    },
+    {
+     "id": "kalsel-11",
+     "closeness": 0.144
+    }
+   ]
+  },
+  {
+   "id": "sulsel-04",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "ambo_upe",
+   "title": "Bank Sampah ri Sikolae",
+   "text": "Ri sikolaku engka bank sampah. Ana' sikolae tiwi botolo plastik pole ri bolana, nainappa ritimbang. Dui'na ripake melli bo'. Makanja' narekko sininna sikolae pogau'i.",
+   "text_id": "Di sekolah saya ada bank sampah. Siswa membawa botol plastik dari rumah, lalu ditimbang. Uangnya dipakai membeli buku. Bagus kalau semua sekolah melakukannya.",
+   "text_en": "My school has a waste bank. Students bring plastic bottles from home, and they are weighed. The money is used to buy books. It would be good if all schools did this.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-05",
+     "closeness": 0.397
+    },
+    {
+     "id": "sulsel-15",
+     "closeness": 0.392
+    },
+    {
+     "id": "kalsel-08",
+     "closeness": 0.174
+    }
+   ]
+  },
+  {
+   "id": "sulsel-05",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "indo_tang",
+   "title": "Salo'e Tennia Onrong Roppo",
+   "text": "Salo' ri kampongku pennoni roppo plastik. Narekko bosi, lempe'i nasaba mapeppe'i salo'e. Aja'na makkabbuang roppo ri salo'e. Idi' muto matu nakenna lempe'.",
+   "text_id": "Sungai di kampung saya sudah penuh sampah plastik. Kalau hujan, banjir karena sungai tersumbat. Jangan lagi membuang sampah ke sungai. Kita sendiri nanti yang kena banjir.",
+   "text_en": "The river in my village is full of plastic waste. When it rains it floods because the river is blocked. Stop throwing trash in the river. We are the ones who will be flooded.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-03",
+     "closeness": 0.553
+    },
+    {
+     "id": "sulsel-11",
+     "closeness": 0.354
+    },
+    {
+     "id": "ntb-10",
+     "closeness": 0.331
+    }
+   ]
+  },
+  {
+   "id": "sulsel-06",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "sitti_bone",
+   "title": "Tiwi Tas Pole ri Bolae",
+   "text": "Narekko laoki' ri pasa'e, tiwi tas pole ri bolae. Aja' tamaelo riwereng kantong plastik. Indo'ku riolo mappake baku' lao ri pasa'e. Makanja' narekko ripogau'si.",
+   "text_id": "Kalau pergi ke pasar, bawalah tas dari rumah. Jangan mau diberi kantong plastik. Ibu saya dulu memakai bakul ke pasar. Bagus kalau dilakukan lagi.",
+   "text_en": "When you go to the market, bring a bag from home. Refuse plastic bags. My mother used to carry a woven basket to the market. It would be good to do that again.",
+   "page": null,
+   "theme": "bring-your-own",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-01",
+     "closeness": 0.238
+    },
+    {
+     "id": "kalsel-14",
+     "closeness": 0.236
+    },
+    {
+     "id": "kalsel-07",
+     "closeness": 0.21
+    }
+   ]
+  },
+  {
+   "id": "sulsel-07",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "daeng_parepare",
+   "title": "Oto Roppo De' Naengka",
+   "text": "Ri kampongku, oto roppo'e wekka siseng bawang siminggu naengka. Roppo'e mattumpu' ri wiring laleng'e namakebbong. Pammarentae parellu tambai oto sibawa onrong roppo.",
+   "text_id": "Di kampung saya, truk sampah hanya datang sekali seminggu. Sampah menumpuk di pinggir jalan dan berbau. Pemerintah perlu menambah truk dan tempat sampah.",
+   "text_en": "In my village the garbage truck comes only once a week. Trash piles up by the road and smells. The government needs to add trucks and bins.",
+   "page": null,
+   "theme": "government-services",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-08",
+     "closeness": 0.33
+    },
+    {
+     "id": "kalsel-11",
+     "closeness": 0.294
+    },
+    {
+     "id": "kalsel-10",
+     "closeness": 0.282
+    }
+   ]
+  },
+  {
+   "id": "sulsel-08",
+   "wiki": "sulsel",
+   "lang": "bug",
+   "user": "guru_sengkang",
+   "title": "Paggurui Ana'-ana'e",
+   "text": "Ana'-ana'e parellu ripagguru mappamula ri bolae. Narekko tomatoanna makkabbuang roppo ri onronna, ana'na maccoe'to. Gurue ri sikolae weddingto mappagguru mappasisala roppo.",
+   "text_id": "Anak-anak perlu diajari mulai dari rumah. Kalau orang tuanya membuang sampah pada tempatnya, anaknya ikut juga. Guru di sekolah juga bisa mengajari memilah sampah.",
+   "text_en": "Children need to be taught starting at home. If parents put trash in its place, the children follow. Teachers at school can also teach waste sorting.",
+   "page": null,
+   "theme": "teach-in-our-language",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-16",
+     "closeness": 0.583
+    },
+    {
+     "id": "ntb-12",
+     "closeness": 0.241
+    },
+    {
+     "id": "kalsel-12",
+     "closeness": 0.23
+    }
+   ]
+  },
+  {
+   "id": "sulsel-09",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "dg_ngalle",
+   "title": "Teaki' Tunui Loroa",
+   "text": "Jai tau ri kamponga antunui loroa ri dallekang balla'na. Rumbuna a'jari garring ri ana'-ana'ka. Makassar bambang dudumi, teaki' tambai. Bajikangngangi nipasisa'la' loroa.",
+   "text_id": "Banyak orang di kampung membakar sampah di depan rumahnya. Asapnya menjadi penyakit bagi anak-anak. Makassar sudah sangat panas, jangan kita tambah. Lebih baik sampah dipilah.",
+   "text_en": "Many people in the kampung burn trash in front of their houses. The smoke makes children sick. Makassar is already very hot, let us not add to it. Better to sort the waste.",
+   "page": null,
+   "theme": "stop-burning",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-01",
+     "closeness": 0.573
+    },
+    {
+     "id": "ntb-08",
+     "closeness": 0.419
+    },
+    {
+     "id": "sulsel-03",
+     "closeness": 0.192
+    }
+   ]
+  },
+  {
+   "id": "sulsel-10",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "nurul_gowa",
+   "title": "Rumbu Loro ri Bangngia",
+   "text": "Sanging bangngi nia' rumbu loro antama' ri balla'ku. Andikku sussai a'mai'. Punna nipauang, larroi tau toaya. Parallui nia' atorang battu ri RT angkanaya tena nakkulle nitunu loroa.",
+   "text_id": "Setiap malam ada asap sampah masuk ke rumah saya. Adik saya susah bernapas. Kalau ditegur, orang tua itu marah. Perlu ada aturan dari RT bahwa sampah tidak boleh dibakar.",
+   "text_en": "Every night trash smoke comes into my house. My little sibling has trouble breathing. When told, the older neighbours get angry. We need a rule from the neighbourhood head that trash must not be burned.",
+   "page": null,
+   "theme": "stop-burning",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-01",
+     "closeness": 0.405
+    },
+    {
+     "id": "ntb-08",
+     "closeness": 0.402
+    },
+    {
+     "id": "sulsel-07",
+     "closeness": 0.155
+    }
+   ]
+  },
+  {
+   "id": "sulsel-11",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "aco_tallo",
+   "title": "Solonganga Rassi Loro",
+   "text": "Solongang ri dallekang balla'ku rassi loro plastik. Punna bosi, a'bai nasaba' tena nakkulle a'lo'lorang je'neka. Katte ngaseng parallu a'bulo sibatang ampakatangkasaki solonganga.",
+   "text_id": "Selokan di depan rumah saya penuh sampah plastik. Kalau hujan, banjir karena air tidak bisa mengalir. Kita semua perlu a'bulo sibatang (bersatu) membersihkan selokan.",
+   "text_en": "The drain in front of my house is full of plastic waste. When it rains it floods because water cannot flow. We all need a'bulo sibatang (to stand as one) and clean the drains.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-05",
+     "closeness": 0.354
+    },
+    {
+     "id": "ntb-10",
+     "closeness": 0.276
+    },
+    {
+     "id": "kalsel-03",
+     "closeness": 0.21
+    }
+   ]
+  },
+  {
+   "id": "sulsel-12",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "ria_losari",
+   "title": "Tamparanga ri Losari",
+   "text": "Punna a'jappa-jappaki' ri Losari, jai loro plastik ri tamparanga. Siri'-siri'ki' ri toanaya. Teaki' ammelaki loro ri binangayya nasaba' mangei ri tamparanga.",
+   "text_id": "Kalau kita jalan-jalan di Losari, banyak sampah plastik di laut. Kita malu kepada tamu. Jangan membuang sampah ke sungai karena akan sampai ke laut.",
+   "text_en": "When we stroll at Losari, there is a lot of plastic waste in the sea. We feel ashamed in front of visitors. Do not throw trash into the river because it ends up in the sea.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-01",
+     "closeness": 0.261
+    },
+    {
+     "id": "bali-11",
+     "closeness": 0.232
+    },
+    {
+     "id": "kalsel-01",
+     "closeness": 0.226
+    }
+   ]
+  },
+  {
+   "id": "sulsel-13",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "dg_tata",
+   "title": "TPA Antang Rassimi",
+   "text": "TPA Antang rassimi siagang le'ba'mi akkanre pepe'. Pamarentayya parallui ambangung tampa' pangolaang loro ri tunggala' kecamatang. Teami nierang ngaseng mange ri Antang.",
+   "text_id": "TPA Antang sudah penuh dan pernah terbakar. Pemerintah perlu membangun tempat pengolahan sampah di setiap kecamatan. Jangan lagi dibawa semua ke Antang.",
+   "text_en": "The Antang landfill is full and has caught fire before. The government needs to build a waste processing site in every district. Stop sending everything to Antang.",
+   "page": null,
+   "theme": "government-services",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-09",
+     "closeness": 0.485
+    },
+    {
+     "id": "kalsel-10",
+     "closeness": 0.449
+    },
+    {
+     "id": "bali-13",
+     "closeness": 0.444
+    }
+   ]
+  },
+  {
+   "id": "sulsel-14",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "kr_sila",
+   "title": "Siri' na Pacce",
+   "text": "Tau Mangkasaraka nia' siri' na paccena. Pacce, iamintu angkasiaki pa'risi'na paranta tau. Punna ammelakki' loro ri solonganga, tau ri ampi'ta a'ba. Kemae paccenta?",
+   "text_id": "Orang Makassar punya siri' na pacce. Pacce artinya ikut merasakan sakitnya sesama. Kalau kita membuang sampah di selokan, tetangga kita kebanjiran. Di mana pacce kita?",
+   "text_en": "Makassarese people have siri' na pacce. Pacce means feeling the pain of others. If we throw trash in the drain, our neighbours get flooded. Where is our pacce?",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-02",
+     "closeness": 0.298
+    },
+    {
+     "id": "ntb-05",
+     "closeness": 0.094
+    },
+    {
+     "id": "bali-14",
+     "closeness": 0.079
+    }
+   ]
+  },
+  {
+   "id": "sulsel-15",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "fitri_takalar",
+   "title": "Loro A'jari Doe'",
+   "text": "Ri lorongku nia' bank sampah. Ammakku angngerangi botolo' siagang karatasa' tunggala' minggu. Doe'na nipake ammalli barasa'. Loroa tena na loro punna niissengi nipasisa'la'.",
+   "text_id": "Di lorong saya ada bank sampah. Ibu saya membawa botol dan kertas setiap minggu. Uangnya dipakai membeli beras. Sampah bukan sampah kalau kita tahu memilahnya.",
+   "text_en": "My alley has a waste bank. My mother brings bottles and paper every week. The money buys rice. Trash is not trash if we know how to sort it.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-04",
+     "closeness": 0.392
+    },
+    {
+     "id": "kalsel-08",
+     "closeness": 0.343
+    },
+    {
+     "id": "kalsel-09",
+     "closeness": 0.228
+    }
+   ]
+  },
+  {
+   "id": "sulsel-16",
+   "wiki": "sulsel",
+   "lang": "mak",
+   "user": "anca_kritik",
+   "title": "Inai Appare' Plastik?",
+   "text": "Tunggala' allo katte nipasala. Mingka inai appare' plastik sachet kammaya jaina? Perusahaanga parallui ambayara'. Pamarentayya teai mallak ri perusahaang lompoa.",
+   "text_id": "Setiap hari kita yang disalahkan. Tetapi siapa yang membuat plastik sachet sebanyak itu? Perusahaan harus membayar. Pemerintah jangan takut pada perusahaan besar.",
+   "text_en": "Every day we are the ones blamed. But who makes all those plastic sachets? Companies must pay. The government should not be afraid of big companies.",
+   "page": null,
+   "theme": "producers",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-18",
+     "closeness": 0.496
+    },
+    {
+     "id": "kalsel-14",
+     "closeness": 0.163
+    },
+    {
+     "id": "bali-19",
+     "closeness": 0.157
+    }
+   ]
+  },
+  {
+   "id": "kalsel-01",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "utuh_martapura",
+   "title": "Sungai Kita Lain Wadah Sampah",
+   "text": "Banjarmasin kota saribu sungai, tagal sungainya hibak sampah plastik. Urang masih mambuang sampah matan lanting. Amun sungai rigat, kita jua nang rugi. Jangan lagi mambuang sampah ka sungai.",
+   "text_id": "Banjarmasin kota seribu sungai, tetapi sungainya penuh sampah plastik. Orang masih membuang sampah dari lanting (rumah apung). Kalau sungai kotor, kita juga yang rugi. Jangan lagi membuang sampah ke sungai.",
+   "text_en": "Banjarmasin is the city of a thousand rivers, but the rivers are full of plastic waste. People still throw trash from their lanting (floating houses). If the river is dirty, we are the ones who lose. Stop throwing trash in the river.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-05",
+     "closeness": 0.329
+    },
+    {
+     "id": "bali-11",
+     "closeness": 0.23
+    },
+    {
+     "id": "sulsel-12",
+     "closeness": 0.226
+    }
+   ]
+  },
+  {
+   "id": "kalsel-02",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "galuh_kuin",
+   "title": "Pasar Terapung Hibak Plastik",
+   "text": "Ulun rancak ka pasar terapung. Wayahini banyak plastik tarapung di banyu, turis gin mamoto. Supan banar. Acil-acil jukung kawa mamakai daun pisang lawan bakul nang kaya bahari.",
+   "text_id": "Saya sering ke pasar terapung. Sekarang banyak plastik mengapung di air, turis pun memotretnya. Malu sekali. Ibu-ibu pedagang perahu bisa memakai daun pisang dan bakul seperti dulu.",
+   "text_en": "I often go to the floating market. Now a lot of plastic floats on the water and tourists photograph it. It is so embarrassing. The women trading from boats could use banana leaves and baskets like in the old days.",
+   "page": null,
+   "theme": "small-sellers",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-19",
+     "closeness": 0.318
+    },
+    {
+     "id": "bali-03",
+     "closeness": 0.259
+    },
+    {
+     "id": "sulsel-12",
+     "closeness": 0.2
+    }
+   ]
+  },
+  {
+   "id": "kalsel-03",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "amang_baah",
+   "title": "Banjir Karana Sampah",
+   "text": "Tiap musim hujan kampung ulun banjir. Parit lawan sungai halus pampat ulih sampah plastik. Pamarintah parlu mangaruk sungai, tagal warga jua jangan mambuang sampah ka parit.",
+   "text_id": "Setiap musim hujan kampung saya banjir. Parit dan sungai kecil tersumbat oleh sampah plastik. Pemerintah perlu mengeruk sungai, tetapi warga juga jangan membuang sampah ke parit.",
+   "text_en": "Every rainy season my village floods. Ditches and small rivers are blocked by plastic waste. The government needs to dredge the rivers, but residents must also stop throwing trash in the ditches.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-05",
+     "closeness": 0.553
+    },
+    {
+     "id": "bali-12",
+     "closeness": 0.347
+    },
+    {
+     "id": "ntb-10",
+     "closeness": 0.223
+    }
+   ]
+  },
+  {
+   "id": "kalsel-04",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "jukung_muda",
+   "title": "Kalotok Pambarasih Sungai",
+   "text": "Ulun baisi usul: buhan pamuda mambarasihi sungai mamakai kalotok tiap Ahad. Sampah nang takumpul ditimbang lawan diumumakan. Urang pasti supan malihat banyaknya sampah saurang.",
+   "text_id": "Saya punya usul: para pemuda membersihkan sungai memakai kelotok (perahu motor) setiap Minggu. Sampah yang terkumpul ditimbang dan diumumkan. Orang pasti malu melihat banyaknya sampah sendiri.",
+   "text_en": "I have a proposal: youth clean the river by kelotok (motor boat) every Sunday. The collected trash is weighed and announced. People will surely feel ashamed seeing how much of it is their own.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-12",
+     "closeness": 0.273
+    },
+    {
+     "id": "ntb-04",
+     "closeness": 0.167
+    },
+    {
+     "id": "sulsel-07",
+     "closeness": 0.159
+    }
+   ]
+  },
+  {
+   "id": "kalsel-05",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "aluh_tumbler",
+   "title": "Tumbler di Sakulah",
+   "text": "Di sakulah ulun, kantin masih bajual banyu galas plastik. Sahari kawa saratus galas tabuang. Baik amun sakulah mambari tumbler lawan manyadiakan galon. Murid kada parlu manukar banyu plastik lagi.",
+   "text_id": "Di sekolah saya, kantin masih menjual air gelas plastik. Sehari bisa seratus gelas terbuang. Sebaiknya sekolah memberi tumbler dan menyediakan galon. Murid tidak perlu membeli air plastik lagi.",
+   "text_en": "At my school the canteen still sells water in plastic cups. A hundred cups can be thrown away in a day. The school should give out tumblers and provide water gallons. Students would no longer need to buy plastic water.",
+   "page": null,
+   "theme": "bring-your-own",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-04",
+     "closeness": 0.397
+    },
+    {
+     "id": "bali-02",
+     "closeness": 0.303
+    },
+    {
+     "id": "bali-18",
+     "closeness": 0.197
+    }
+   ]
+  },
+  {
+   "id": "kalsel-06",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "nanang_wadai",
+   "title": "Wadai Babungkus Daun",
+   "text": "Bahari wadai Banjar dibungkus daun pisang, wayahini plastik haja. Pasar wadai Ramadan mahasilakan sampah plastik banyak banar. Ulun maminta padagang babulik ka daun, pambali mambawa wadah saurang.",
+   "text_id": "Dulu kue Banjar dibungkus daun pisang, sekarang plastik saja. Pasar wadai Ramadan menghasilkan sampah plastik banyak sekali. Saya meminta pedagang kembali ke daun, pembeli membawa wadah sendiri.",
+   "text_en": "Banjar cakes used to be wrapped in banana leaves, now it is all plastic. The Ramadan cake market produces a huge amount of plastic waste. I ask sellers to go back to leaves and buyers to bring their own containers.",
+   "page": null,
+   "theme": "bring-your-own",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-03",
+     "closeness": 0.415
+    },
+    {
+     "id": "bali-04",
+     "closeness": 0.346
+    },
+    {
+     "id": "bali-19",
+     "closeness": 0.321
+    }
+   ]
+  },
+  {
+   "id": "kalsel-07",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "diyang_bakul",
+   "title": "Bakul Purun Gasan ka Pasar",
+   "text": "Urang Banjar baisi bakul purun, anyaman asli Banua. Amun ka pasar mambawa bakul purun, kada parlu kantong plastik. Pangrajin purun di kampung gin dapat rajaki.",
+   "text_id": "Orang Banjar punya bakul purun, anyaman asli Banua. Kalau ke pasar membawa bakul purun, tidak perlu kantong plastik. Perajin purun di kampung pun dapat rezeki.",
+   "text_en": "Banjar people have the purun basket, a weave native to Banua. If you take a purun basket to the market, you need no plastic bags. Purun weavers in the villages earn a living too.",
+   "page": null,
+   "theme": "bring-your-own",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-04",
+     "closeness": 0.238
+    },
+    {
+     "id": "sulsel-06",
+     "closeness": 0.21
+    },
+    {
+     "id": "bali-03",
+     "closeness": 0.2
+    }
+   ]
+  },
+  {
+   "id": "kalsel-08",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "anang_bank",
+   "title": "Bank Sampah di Langgar",
+   "text": "Di kampung ulun, langgar baisi bank sampah. Jamaah mambawa botol lawan kardus tiap Jumat. Duitnya gasan kas langgar. Sampah bakurang, langgar gin bauntung.",
+   "text_id": "Di kampung saya, langgar (musala) punya bank sampah. Jamaah membawa botol dan kardus setiap Jumat. Uangnya untuk kas langgar. Sampah berkurang, langgar pun beruntung.",
+   "text_en": "In my village the langgar (prayer house) has a waste bank. Worshippers bring bottles and cardboard every Friday. The money goes to the langgar's fund. Less waste, and the langgar benefits.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-15",
+     "closeness": 0.343
+    },
+    {
+     "id": "ntb-11",
+     "closeness": 0.189
+    },
+    {
+     "id": "sulsel-04",
+     "closeness": 0.174
+    }
+   ]
+  },
+  {
+   "id": "kalsel-09",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "ading_pilah",
+   "title": "Mamilah Sampah matan Rumah",
+   "text": "Sampah di rumah ulun dipilah jadi tiga: sisa makanan, plastik, lawan kartas. Sisa makanan gasan makanan itik. Amun samunyaan rumah mamilah, tukang sampah kada ngalih lagi.",
+   "text_id": "Sampah di rumah saya dipilah jadi tiga: sisa makanan, plastik, dan kertas. Sisa makanan untuk pakan itik. Kalau semua rumah memilah, petugas sampah tidak kesulitan lagi.",
+   "text_en": "Trash at my house is sorted into three: food scraps, plastic and paper. Food scraps feed the ducks. If every house sorted, the waste workers would have an easier job.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-15",
+     "closeness": 0.228
+    },
+    {
+     "id": "sulsel-08",
+     "closeness": 0.206
+    },
+    {
+     "id": "ntb-11",
+     "closeness": 0.15
+    }
+   ]
+  },
+  {
+   "id": "kalsel-10",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "busu_basirih",
+   "title": "TPA Basirih Sudah Hibak",
+   "text": "TPA Basirih sudah hibak, sampah kota batumpuk di pinggir jalan. Pamarintah jangan mahadang darurat hanyar bagawi. Parlu wadah maulah sampah di tiap kacamatan lawan jadwal angkut nang jalas.",
+   "text_id": "TPA Basirih sudah penuh, sampah kota menumpuk di pinggir jalan. Pemerintah jangan menunggu darurat baru bekerja. Perlu tempat pengolahan sampah di tiap kecamatan dan jadwal angkut yang jelas.",
+   "text_en": "The Basirih landfill is full and the city's trash piles up by the roads. The government should not wait for an emergency before acting. We need a processing site in every district and a clear pickup schedule.",
+   "page": null,
+   "theme": "government-services",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-09",
+     "closeness": 0.528
+    },
+    {
+     "id": "sulsel-13",
+     "closeness": 0.449
+    },
+    {
+     "id": "bali-13",
+     "closeness": 0.441
+    }
+   ]
+  },
+  {
+   "id": "kalsel-11",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "kai_tps",
+   "title": "TPS Jauh Banar",
+   "text": "Di kampung ulun kadada TPS. Nang parak jauhnya dua kilo. Makanya urang mambuang sampah ka sungai atawa mambanamnya. Tolong pamarintah maulah TPS nang parak lawan garobak angkut.",
+   "text_id": "Di kampung saya tidak ada TPS. Yang terdekat jauhnya dua kilometer. Makanya orang membuang sampah ke sungai atau membakarnya. Tolong pemerintah membuat TPS yang dekat dan gerobak angkut.",
+   "text_en": "My village has no waste collection point. The nearest is two kilometres away. That is why people throw trash in the river or burn it. Please, government, build a nearby collection point and provide carts.",
+   "page": null,
+   "theme": "government-services",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-13",
+     "closeness": 0.306
+    },
+    {
+     "id": "sulsel-01",
+     "closeness": 0.301
+    },
+    {
+     "id": "sulsel-07",
+     "closeness": 0.294
+    }
+   ]
+  },
+  {
+   "id": "kalsel-12",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "guru_banua",
+   "title": "Pangajaran Banua di Sakulah",
+   "text": "Ulun guru. Murid labih paham amun dipadahi lawan basa Banjar. Ulun maminta pangajaran sampah lawan sungai masuk muatan lokal, lawan bahan basa Banjar. Kakanakan musti tahu sungai itu hidup kita.",
+   "text_id": "Saya guru. Murid lebih paham kalau dijelaskan dengan bahasa Banjar. Saya meminta pelajaran sampah dan sungai masuk muatan lokal, dengan bahan berbahasa Banjar. Anak-anak harus tahu sungai itu hidup kita.",
+   "text_en": "I am a teacher. Students understand better when it is explained in Banjar. I ask that lessons on waste and rivers enter the local curriculum, with Banjar-language materials. Children must know the river is our life.",
+   "page": null,
+   "theme": "teach-in-our-language",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "ntb-12",
+     "closeness": 0.472
+    },
+    {
+     "id": "bali-16",
+     "closeness": 0.246
+    },
+    {
+     "id": "sulsel-08",
+     "closeness": 0.23
+    }
+   ]
+  },
+  {
+   "id": "kalsel-13",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "julak_handil",
+   "title": "Gawi Sabumi",
+   "text": "Urang bahari bagawi basamaan mambarasihi handil, ngarannya gawi sabumi. Wayahini samunyaan mahadang pamarintah. Baik amun tiap RT mahidupakan pulang gawi sabumi sabulan sakali.",
+   "text_id": "Orang dulu bekerja bersama membersihkan handil (saluran), namanya gawi sabumi. Sekarang semuanya menunggu pemerintah. Sebaiknya setiap RT menghidupkan lagi gawi sabumi sebulan sekali.",
+   "text_en": "People used to work together to clean the handil (channels); it was called gawi sabumi. Now everyone waits for the government. Every neighbourhood should bring back gawi sabumi once a month.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-12",
+     "closeness": 0.126
+    },
+    {
+     "id": "ntb-04",
+     "closeness": 0.104
+    },
+    {
+     "id": "sulsel-02",
+     "closeness": 0.095
+    }
+   ]
+  },
+  {
+   "id": "kalsel-14",
+   "wiki": "kalsel",
+   "lang": "bjn",
+   "user": "acil_warung",
+   "title": "Warung Halus Kada Kawa",
+   "text": "Ulun bajual di warung halus. Bungkus kartas larang, plastik murah. Amun plastik ditangati, ulun musti manaikakan harga, pambali bukah. Tolong dibantu dahulu bungkus nang murah.",
+   "text_id": "Saya berjualan di warung kecil. Bungkus kertas mahal, plastik murah. Kalau plastik dilarang, saya harus menaikkan harga, pembeli lari. Tolong dibantu dulu bungkus yang murah.",
+   "text_en": "I sell at a small stall. Paper wrapping is expensive, plastic is cheap. If plastic is banned I must raise prices and buyers will leave. Please help with cheap wrapping first.",
+   "page": null,
+   "theme": "small-sellers",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-19",
+     "closeness": 0.616
+    },
+    {
+     "id": "bali-03",
+     "closeness": 0.415
+    },
+    {
+     "id": "sulsel-06",
+     "closeness": 0.236
+    }
+   ]
+  },
+  {
+   "id": "ntb-01",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "amaq_gili",
+   "title": "Dedoro leq Gili",
+   "text": "Tamu luek dateng jok Gili, laguk dedoro ne ndeq araq taoq. Botol plastik kance bungkus mie bedait leq pante. Hotel kance kapal harus jauq uleq dedoro ne jok Lombok.",
+   "text_id": "Tamu banyak datang ke Gili, tetapi sampahnya tidak punya tempat. Botol plastik dan bungkus mi ditemukan di pantai. Hotel dan kapal harus membawa pulang sampahnya ke Lombok.",
+   "text_en": "Many visitors come to the Gilis, but their waste has nowhere to go. Plastic bottles and noodle wrappers turn up on the beach. Hotels and boats must carry their waste back to Lombok.",
+   "page": null,
+   "theme": "visitors",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-12",
+     "closeness": 0.261
+    },
+    {
+     "id": "bali-11",
+     "closeness": 0.216
+    },
+    {
+     "id": "bali-02",
+     "closeness": 0.172
+    }
+   ]
+  },
+  {
+   "id": "ntb-02",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "inaq_mandalika",
+   "title": "Mandalika Solah, Gubuk Kotor",
+   "text": "Sirkuit Mandalika solah gati, laguk gubuk leq sedin ne penoq dedoro. Lamun araq balapan, dedoro ne nambah. Pemerintah ndaq cume periak taoq tamu, gubuk dengan Sasak endah.",
+   "text_id": "Sirkuit Mandalika bagus sekali, tetapi kampung di sekitarnya penuh sampah. Kalau ada balapan, sampahnya bertambah. Pemerintah jangan hanya mengurus tempat tamu, kampung orang Sasak juga.",
+   "text_en": "The Mandalika circuit is very fine, but the hamlets around it are full of trash. When there is a race, the waste grows. The government should not only care for the visitors' places but for Sasak hamlets too.",
+   "page": null,
+   "theme": "visitors",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-07",
+     "closeness": 0.238
+    },
+    {
+     "id": "kalsel-10",
+     "closeness": 0.218
+    },
+    {
+     "id": "sulsel-01",
+     "closeness": 0.192
+    }
+   ]
+  },
+  {
+   "id": "ntb-03",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "ari_rinjani",
+   "title": "Rinjani Ndeq Taoq Dedoro",
+   "text": "Tiang porter leq Rinjani. Pendaki luek bilin dedoro leq danau Segara Anak. Tiang usul, sebilang pendaki tetimbang dedoro ne sendeq taek kance sesuah turun. Lamun kurang, kene dende.",
+   "text_id": "Saya porter di Rinjani. Banyak pendaki meninggalkan sampah di danau Segara Anak. Saya usul, setiap pendaki ditimbang sampahnya sebelum naik dan sesudah turun. Kalau kurang, kena denda.",
+   "text_en": "I am a porter on Rinjani. Many hikers leave trash at Segara Anak lake. I propose weighing every hiker's waste before going up and after coming down. If some is missing, they are fined.",
+   "page": null,
+   "theme": "visitors",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-10",
+     "closeness": 0.127
+    },
+    {
+     "id": "kalsel-12",
+     "closeness": 0.121
+    },
+    {
+     "id": "kalsel-04",
+     "closeness": 0.116
+    }
+   ]
+  },
+  {
+   "id": "ntb-04",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "mamiq_awik",
+   "title": "Awik-awik Dedoro",
+   "text": "Gubuk tiang bedoe awik-awik: sai-sai teteh dedoro leq kokoq, kene dende beras sekarung. Sejak nike kokoq te bersih. Awik-awik lebih tetakutin isiq dengan dibanding perda.",
+   "text_id": "Kampung saya punya awik-awik (aturan adat): siapa pun membuang sampah ke sungai, kena denda beras sekarung. Sejak itu sungai kami bersih. Awik-awik lebih ditakuti orang daripada perda.",
+   "text_en": "My hamlet has an awik-awik (customary rule): anyone who throws trash in the river is fined a sack of rice. Since then our river is clean. People fear awik-awik more than local regulations.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-08",
+     "closeness": 0.279
+    },
+    {
+     "id": "sulsel-02",
+     "closeness": 0.199
+    },
+    {
+     "id": "kalsel-04",
+     "closeness": 0.167
+    }
+   ]
+  },
+  {
+   "id": "ntb-05",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "tuan_guru_muda",
+   "title": "Tuan Guru kance Dedoro",
+   "text": "Dengan Sasak dengah gati leq Tuan Guru. Lamun Tuan Guru bebase leq pengajian bahwa teteh dedoro sembarang nike dose, dengan pasti turut. Bersih nike bagian eleq iman.",
+   "text_id": "Orang Sasak sangat mendengar Tuan Guru. Kalau Tuan Guru menyampaikan di pengajian bahwa membuang sampah sembarangan itu dosa, orang pasti ikut. Kebersihan itu sebagian dari iman.",
+   "text_en": "Sasak people listen closely to the Tuan Guru (religious teachers). If a Tuan Guru says at religious study that littering is a sin, people will follow. Cleanliness is part of faith.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-10",
+     "closeness": 0.253
+    },
+    {
+     "id": "kalsel-12",
+     "closeness": 0.185
+    },
+    {
+     "id": "sulsel-08",
+     "closeness": 0.159
+    }
+   ]
+  },
+  {
+   "id": "ntb-06",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "dende_begawe",
+   "title": "Begawe Ndeq Kadu Plastik",
+   "text": "Lamun begawe, dengan kadu gelas plastik kance kotak nasi beribu-ribu. Laeq dengan kadu dulang kance daun. Tiang ngajak gubuk miaq piring kance gelas bareng saq tao tesilaq.",
+   "text_id": "Kalau begawe (pesta adat), orang memakai gelas plastik dan kotak nasi beribu-ribu. Dulu orang memakai dulang dan daun. Saya mengajak kampung membuat piring dan gelas bersama yang bisa dipinjam.",
+   "text_en": "At a begawe (traditional feast), people use plastic cups and rice boxes by the thousand. In the past people used dulang trays and leaves. I invite the hamlet to keep shared plates and glasses that can be borrowed.",
+   "page": null,
+   "theme": "bring-your-own",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-02",
+     "closeness": 0.239
+    },
+    {
+     "id": "bali-09",
+     "closeness": 0.205
+    },
+    {
+     "id": "kalsel-06",
+     "closeness": 0.195
+    }
+   ]
+  },
+  {
+   "id": "ntb-07",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "lale_nyongkolan",
+   "title": "Nyongkolan Bersih",
+   "text": "Sesuah nyongkolan, rurung penoq botol kance bungkus jaje. Tiang usul sebilang rombongan nyongkolan jauq karung dedoro kance aiq leq galon. Adat te solah, rurung te endah harus solah.",
+   "text_id": "Sesudah nyongkolan (arak-arakan pengantin), jalan penuh botol dan bungkus jajan. Saya usul setiap rombongan nyongkolan membawa karung sampah dan air dalam galon. Adat kita indah, jalan kita juga harus indah.",
+   "text_en": "After a nyongkolan (wedding procession), the road is full of bottles and snack wrappers. I propose every procession group carry trash sacks and water in gallons. Our custom is beautiful, so our roads should be too.",
+   "page": null,
+   "theme": "custom-and-shame",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-02",
+     "closeness": 0.248
+    },
+    {
+     "id": "bali-09",
+     "closeness": 0.181
+    },
+    {
+     "id": "bali-01",
+     "closeness": 0.097
+    }
+   ]
+  },
+  {
+   "id": "ntb-08",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "sahnan_tunuq",
+   "title": "Ndaq Tunuq Dedoro",
+   "text": "Leq gubuk tiang, dengan tunuq dedoro sebilang kelemaq. Pendet ne tame jok bale, kanak-kanak batuk. Ndeq araq truk dedoro saq dateng. Lamun araq taoq teteh, dengan ndeq gen tunuq.",
+   "text_id": "Di kampung saya, orang membakar sampah setiap pagi. Asapnya masuk ke rumah, anak-anak batuk. Tidak ada truk sampah yang datang. Kalau ada tempat membuang, orang tidak akan membakar.",
+   "text_en": "In my hamlet people burn trash every morning. The smoke comes into the houses and children cough. No garbage truck ever comes. If there were a place to put it, people would not burn it.",
+   "page": null,
+   "theme": "stop-burning",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-01",
+     "closeness": 0.52
+    },
+    {
+     "id": "sulsel-09",
+     "closeness": 0.419
+    },
+    {
+     "id": "sulsel-10",
+     "closeness": 0.402
+    }
+   ]
+  },
+  {
+   "id": "ntb-09",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "rian_kebon",
+   "title": "Kebon Kongok Uah Penoq",
+   "text": "TPA Kebon Kongok uah penoq, dedoro Mataram numpuk leq sedin rurung. Pemerintah harus miaq taoq ngolah dedoro leq sebilang kecamatan. Ndaq antih penoq malik baruq begawean.",
+   "text_id": "TPA Kebon Kongok sudah penuh, sampah Mataram menumpuk di pinggir jalan. Pemerintah harus membuat tempat pengolahan sampah di setiap kecamatan. Jangan tunggu penuh lagi baru bekerja.",
+   "text_en": "The Kebon Kongok landfill is full and Mataram's trash piles up by the roads. The government must build a processing site in every district. Do not wait for it to fill again before working.",
+   "page": null,
+   "theme": "government-services",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-10",
+     "closeness": 0.528
+    },
+    {
+     "id": "sulsel-13",
+     "closeness": 0.485
+    },
+    {
+     "id": "bali-13",
+     "closeness": 0.364
+    }
+   ]
+  },
+  {
+   "id": "ntb-10",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "baiq_kokoq",
+   "title": "Kokoq Jangkuk",
+   "text": "Kokoq Jangkuk laeq taoq te mandiq, nane penoq popok kance plastik. Lamun ujan, aiq ne taek jok bale. Ite pade harus mulai eleq diriq: ndaq teteh dedoro jok kokoq.",
+   "text_id": "Sungai Jangkuk dulu tempat kami mandi, sekarang penuh popok dan plastik. Kalau hujan, airnya naik ke rumah. Kita semua harus mulai dari diri sendiri: jangan membuang sampah ke sungai.",
+   "text_en": "The Jangkuk river used to be where we bathed; now it is full of diapers and plastic. When it rains the water rises into our houses. We must all start with ourselves: do not throw trash in the river.",
+   "page": null,
+   "theme": "rivers-and-sea",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "sulsel-05",
+     "closeness": 0.331
+    },
+    {
+     "id": "sulsel-11",
+     "closeness": 0.276
+    },
+    {
+     "id": "kalsel-03",
+     "closeness": 0.223
+    }
+   ]
+  },
+  {
+   "id": "ntb-11",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "herman_maggot",
+   "title": "Dedoro Jari Empan",
+   "text": "Leq gubuk tiang, pemuda piara maggot. Sisa nasi kance sayur eleq begawe tebeng maggot, maggot ne jari empan manuk kance empaq. Dedoro kurang, pemuda mauq kepeng.",
+   "text_id": "Di kampung saya, pemuda memelihara maggot. Sisa nasi dan sayur dari pesta diberikan ke maggot, maggotnya jadi pakan ayam dan ikan. Sampah berkurang, pemuda dapat uang.",
+   "text_en": "In my hamlet the youth raise maggots. Leftover rice and vegetables from feasts go to the maggots, and the maggots become feed for chickens and fish. Less waste, and the youth earn money.",
+   "page": null,
+   "theme": "sort-and-make-value",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-07",
+     "closeness": 0.309
+    },
+    {
+     "id": "kalsel-08",
+     "closeness": 0.189
+    },
+    {
+     "id": "bali-12",
+     "closeness": 0.156
+    }
+   ]
+  },
+  {
+   "id": "ntb-12",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "bu_guru_praya",
+   "title": "Ajah Kanak Kadu Base Sasak",
+   "text": "Tiang guru SD. Kanak-kanak lebih ngerti lamun teajah kadu base Sasak. Tiang miaq lelakaq (pantun Sasak) soal dedoro, kanak-kanak girang gati. Sekolah harus bedoe buku base Sasak soal lingkungan.",
+   "text_id": "Saya guru SD. Anak-anak lebih mengerti kalau diajar dengan bahasa Sasak. Saya membuat lelakaq (pantun Sasak) tentang sampah, anak-anak senang sekali. Sekolah harus punya buku berbahasa Sasak tentang lingkungan.",
+   "text_en": "I am a primary school teacher. Children understand better when taught in Sasak. I wrote lelakaq (Sasak verses) about waste and the children loved it. Schools should have Sasak-language books about the environment.",
+   "page": null,
+   "theme": "teach-in-our-language",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "kalsel-12",
+     "closeness": 0.472
+    },
+    {
+     "id": "bali-16",
+     "closeness": 0.296
+    },
+    {
+     "id": "sulsel-08",
+     "closeness": 0.241
+    }
+   ]
+  },
+  {
+   "id": "ntb-13",
+   "wiki": "ntb",
+   "lang": "sas",
+   "user": "nelayan_ampenan",
+   "title": "Dedoro Eleq Segare",
+   "text": "Amaq tiang nelayan leq Ampenan. Jaring ne nane lebih luek mauq plastik dibanding empaq. Dedoro nike ndeq cume eleq Lombok, dateng eleq pulau lain endah. Ite butuh begawean bareng antar pulau.",
+   "text_id": "Ayah saya nelayan di Ampenan. Jaringnya sekarang lebih banyak mendapat plastik daripada ikan. Sampah itu tidak hanya dari Lombok, datang dari pulau lain juga. Kita butuh kerja sama antarpulau.",
+   "text_en": "My father is a fisherman in Ampenan. His net now catches more plastic than fish. That waste is not only from Lombok; it also comes from other islands. We need islands to work together.",
+   "page": null,
+   "theme": "producers",
+   "placed_by": "machine",
+   "near_other_languages": [
+    {
+     "id": "bali-21",
+     "closeness": 0.193
+    },
+    {
+     "id": "kalsel-02",
+     "closeness": 0.147
+    },
+    {
+     "id": "kalsel-01",
+     "closeness": 0.141
+    }
+   ]
+  }
+ ],
+ "kept_terms": [
+  {
+   "term": "a'bulo sibatang",
+   "gloss_id": "bersatu",
+   "gloss_en": "to stand as one",
+   "lang": "mak",
+   "entries": [
+    "sulsel-11"
+   ]
+  },
+  {
+   "term": "awik-awik",
+   "gloss_id": "aturan adat",
+   "gloss_en": "customary rule",
+   "lang": "sas",
+   "entries": [
+    "ntb-04"
+   ]
+  },
+  {
+   "term": "begawe",
+   "gloss_id": "pesta adat",
+   "gloss_en": "traditional feast",
+   "lang": "sas",
+   "entries": [
+    "ntb-06"
+   ]
+  },
+  {
+   "term": "handil",
+   "gloss_id": "saluran",
+   "gloss_en": "channels",
+   "lang": "bjn",
+   "entries": [
+    "kalsel-13"
+   ]
+  },
+  {
+   "term": "ingka",
+   "gloss_id": "piring lidi",
+   "gloss_en": "palm-rib plates",
+   "lang": "ban",
+   "entries": [
+    "bali-03"
+   ]
+  },
+  {
+   "term": "langgar",
+   "gloss_id": "musala",
+   "gloss_en": "prayer house",
+   "lang": "bjn",
+   "entries": [
+    "kalsel-08"
+   ]
+  },
+  {
+   "term": "lanting",
+   "gloss_id": "rumah apung",
+   "gloss_en": "floating houses",
+   "lang": "bjn",
+   "entries": [
+    "kalsel-01"
+   ]
+  },
+  {
+   "term": "lelakaq",
+   "gloss_id": "pantun Sasak",
+   "gloss_en": "Sasak verses",
+   "lang": "sas",
+   "entries": [
+    "ntb-12"
+   ]
+  },
+  {
+   "term": "ngayah",
+   "gloss_id": "bekerja sukarela",
+   "gloss_en": "volunteer",
+   "lang": "ban",
+   "entries": [
+    "bali-06"
+   ]
+  },
+  {
+   "term": "nyongkolan",
+   "gloss_id": "arak-arakan pengantin",
+   "gloss_en": "wedding procession",
+   "lang": "sas",
+   "entries": [
+    "ntb-07"
+   ]
+  },
+  {
+   "term": "perarem",
+   "gloss_id": "aturan adat",
+   "gloss_en": "customary rule",
+   "lang": "ban",
+   "entries": [
+    "bali-08"
+   ]
+  },
+  {
+   "term": "sekaa teruna",
+   "gloss_id": "kelompok pemuda",
+   "gloss_en": "youth group",
+   "lang": "ban",
+   "entries": [
+    "bali-07"
+   ]
+  },
+  {
+   "term": "siri'",
+   "gloss_id": "rasa malu dan harga diri",
+   "gloss_en": "shame and honour",
+   "lang": "bug",
+   "entries": [
+    "sulsel-02"
+   ]
+  },
+  {
+   "term": "tudang sipulung",
+   "gloss_id": "duduk bermusyawarah",
+   "gloss_en": "sitting together to deliberate",
+   "lang": "bug",
+   "entries": [
+    "sulsel-03"
+   ]
+  }
+ ],
+ "language_eval": {
+  "letters-only baseline": {
+   "pairs": {
+    "indonesian": {
+     "balinese": 0.985,
+     "buginese": 0.805,
+     "banjarese": 0.995,
+     "javanese": 0.9775
+    },
+    "balinese": {
+     "indonesian": 0.985,
+     "buginese": 0.78,
+     "banjarese": 0.945,
+     "javanese": 0.97
+    },
+    "buginese": {
+     "indonesian": 0.845,
+     "balinese": 0.7975,
+     "banjarese": 0.805,
+     "javanese": 0.7825
+    },
+    "banjarese": {
+     "indonesian": 0.995,
+     "balinese": 0.945,
+     "buginese": 0.7675,
+     "javanese": 0.9525
+    },
+    "javanese": {
+     "indonesian": 0.99,
+     "balinese": 0.9725,
+     "buginese": 0.765,
+     "banjarese": 0.955
+    }
+   },
+   "n": 400
+  },
+  "intfloat/multilingual-e5-small": {
+   "pairs": {
+    "indonesian": {
+     "balinese": 0.8275,
+     "buginese": 0.545,
+     "banjarese": 0.9025,
+     "javanese": 0.9075
+    },
+    "balinese": {
+     "indonesian": 0.82,
+     "buginese": 0.705,
+     "banjarese": 0.87,
+     "javanese": 0.945
+    },
+    "buginese": {
+     "indonesian": 0.3675,
+     "balinese": 0.585,
+     "banjarese": 0.5025,
+     "javanese": 0.6225
+    },
+    "banjarese": {
+     "indonesian": 0.905,
+     "balinese": 0.8725,
+     "buginese": 0.6325,
+     "javanese": 0.9475
+    },
+    "javanese": {
+     "indonesian": 0.87,
+     "balinese": 0.92,
+     "buginese": 0.7025,
+     "banjarese": 0.93
+    }
+   },
+   "n": 400,
+   "seconds_on_cpu": 109
+  },
+  "sentence-transformers/LaBSE": {
+   "pairs": {
+    "indonesian": {
+     "balinese": 0.9375,
+     "buginese": 0.5675,
+     "banjarese": 0.96,
+     "javanese": 1.0
+    },
+    "balinese": {
+     "indonesian": 0.98,
+     "buginese": 0.6775,
+     "banjarese": 0.9225,
+     "javanese": 0.9675
+    },
+    "buginese": {
+     "indonesian": 0.7,
+     "balinese": 0.685,
+     "banjarese": 0.685,
+     "javanese": 0.7025
+    },
+    "banjarese": {
+     "indonesian": 0.9875,
+     "balinese": 0.9125,
+     "buginese": 0.6475,
+     "javanese": 0.975
+    },
+    "javanese": {
+     "indonesian": 1.0,
+     "balinese": 0.9425,
+     "buginese": 0.6325,
+     "banjarese": 0.96
+    }
+   },
+   "n": 400,
+   "seconds_on_cpu": 407
+  },
+  "BAAI/bge-m3": {
+   "pairs": {
+    "indonesian": {
+     "balinese": 0.9425,
+     "buginese": 0.6475,
+     "banjarese": 0.9825,
+     "javanese": 0.9825
+    },
+    "balinese": {
+     "indonesian": 0.9825,
+     "buginese": 0.735,
+     "banjarese": 0.9425,
+     "javanese": 0.975
+    },
+    "buginese": {
+     "indonesian": 0.7675,
+     "balinese": 0.77,
+     "banjarese": 0.7525,
+     "javanese": 0.77
+    },
+    "banjarese": {
+     "indonesian": 0.9925,
+     "balinese": 0.9375,
+     "buginese": 0.6975,
+     "javanese": 0.9825
+    },
+    "javanese": {
+     "indonesian": 0.9925,
+     "balinese": 0.9625,
+     "buginese": 0.6875,
+     "banjarese": 0.98
+    }
+   },
+   "n": 400,
+   "seconds_on_cpu": 1551
+  }
+ }
+}

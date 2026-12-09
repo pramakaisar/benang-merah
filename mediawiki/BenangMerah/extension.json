@@ -1,0 +1,28 @@
+{
+	"name": "BenangMerah",
+	"version": "0.1.0",
+	"author": "Prama Kaisar",
+	"descriptionmsg": "benangmerah-desc",
+		"type": "specialpage",
+	"requires": { "MediaWiki": ">= 1.39" },
+	"AutoloadNamespaces": { "MediaWiki\\Extension\\BenangMerah\\": "includes/" },
+	"namespaces": [
+		{ "id": 3200, "constant": "NS_BENANGMERAH", "name": "BenangMerah", "defaultcontentmodel": "json", "subpages": true },
+		{ "id": 3201, "constant": "NS_BENANGMERAH_TALK", "name": "BenangMerah_talk", "subpages": true }
+	],
+	"SpecialPages": { "BenangMerah": "MediaWiki\\Extension\\BenangMerah\\SpecialBenangMerah" },
+	"Hooks": { "ParserFirstCallInit": "main" },
+	"HookHandlers": { "main": { "class": "MediaWiki\\Extension\\BenangMerah\\Hooks" } },
+	"MessagesDirs": { "BenangMerah": [ "i18n" ] },
+	"ExtensionMessagesFiles": { "BenangMerahAlias": "BenangMerah.alias.php" },
+	"ResourceFileModulePaths": { "localBasePath": "resources", "remoteExtPath": "BenangMerah/resources" },
+	"ResourceModules": {
+		"ext.benangMerah": {
+			"scripts": [ "app.js", "wiki.js" ],
+			"styles": [ "app.css", "wiki.css" ],
+			"messages": [ "benangmerah-missing" ],
+			"dependencies": [ "mediawiki.api", "mediawiki.util", "mediawiki.user" ]
+		}
+	},
+	"manifest_version": 2
+}

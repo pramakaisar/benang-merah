@@ -1,0 +1,8 @@
+{
+	"@metadata": { "authors": [ "Prama Kaisar" ] },
+	"benangmerah": "Benang merah",
+	"benangmerah-desc": "Menunjukkan kesamaan antara entri wikithon dalam berbagai bahasa daerah. Manusia yang memberi nama kelompok; setiap perubahan adalah revisi halaman.",
+	"benangmerah-list-intro": "Pilih kumpulan entri untuk dibaca.",
+	"benangmerah-none": "Belum ada kumpulan. Jalankan pembangun Benang Merah untuk membuatnya.",
+	"benangmerah-missing": "Tidak ada kumpulan bernama \"$1\"."
+}

@@ -1,0 +1,145 @@
+{
+  "letters-only baseline": {
+    "pairs": {
+      "indonesian": {
+        "balinese": 0.985,
+        "buginese": 0.805,
+        "banjarese": 0.995,
+        "javanese": 0.9775
+      },
+      "balinese": {
+        "indonesian": 0.985,
+        "buginese": 0.78,
+        "banjarese": 0.945,
+        "javanese": 0.97
+      },
+      "buginese": {
+        "indonesian": 0.845,
+        "balinese": 0.7975,
+        "banjarese": 0.805,
+        "javanese": 0.7825
+      },
+      "banjarese": {
+        "indonesian": 0.995,
+        "balinese": 0.945,
+        "buginese": 0.7675,
+        "javanese": 0.9525
+      },
+      "javanese": {
+        "indonesian": 0.99,
+        "balinese": 0.9725,
+        "buginese": 0.765,
+        "banjarese": 0.955
+      }
+    },
+    "n": 400
+  },
+  "intfloat/multilingual-e5-small": {
+    "pairs": {
+      "indonesian": {
+        "balinese": 0.8275,
+        "buginese": 0.545,
+        "banjarese": 0.9025,
+        "javanese": 0.9075
+      },
+      "balinese": {
+        "indonesian": 0.82,
+        "buginese": 0.705,
+        "banjarese": 0.87,
+        "javanese": 0.945
+      },
+      "buginese": {
+        "indonesian": 0.3675,
+        "balinese": 0.585,
+        "banjarese": 0.5025,
+        "javanese": 0.6225
+      },
+      "banjarese": {
+        "indonesian": 0.905,
+        "balinese": 0.8725,
+        "buginese": 0.6325,
+        "javanese": 0.9475
+      },
+      "javanese": {
+        "indonesian": 0.87,
+        "balinese": 0.92,
+        "buginese": 0.7025,
+        "banjarese": 0.93
+      }
+    },
+    "n": 400,
+    "seconds_on_cpu": 109
+  },
+  "sentence-transformers/LaBSE": {
+    "pairs": {
+      "indonesian": {
+        "balinese": 0.9375,
+        "buginese": 0.5675,
+        "banjarese": 0.96,
+        "javanese": 1.0
+      },
+      "balinese": {
+        "indonesian": 0.98,
+        "buginese": 0.6775,
+        "banjarese": 0.9225,
+        "javanese": 0.9675
+      },
+      "buginese": {
+        "indonesian": 0.7,
+        "balinese": 0.685,
+        "banjarese": 0.685,
+        "javanese": 0.7025
+      },
+      "banjarese": {
+        "indonesian": 0.9875,
+        "balinese": 0.9125,
+        "buginese": 0.6475,
+        "javanese": 0.975
+      },
+      "javanese": {
+        "indonesian": 1.0,
+        "balinese": 0.9425,
+        "buginese": 0.6325,
+        "banjarese": 0.96
+      }
+    },
+    "n": 400,
+    "seconds_on_cpu": 407
+  },
+  "BAAI/bge-m3": {
+    "pairs": {
+      "indonesian": {
+        "balinese": 0.9425,
+        "buginese": 0.6475,
+        "banjarese": 0.9825,
+        "javanese": 0.9825
+      },
+      "balinese": {
+        "indonesian": 0.9825,
+        "buginese": 0.735,
+        "banjarese": 0.9425,
+        "javanese": 0.975
+      },
+      "buginese": {
+        "indonesian": 0.7675,
+        "balinese": 0.77,
+        "banjarese": 0.7525,
+        "javanese": 0.77
+      },
+      "banjarese": {
+        "indonesian": 0.9925,
+        "balinese": 0.9375,
+        "buginese": 0.6975,
+        "javanese": 0.9825
+      },
+      "javanese": {
+        "indonesian": 0.9925,
+        "balinese": 0.9625,
+        "buginese": 0.6875,
+        "banjarese": 0.98
+      }
+    },
+    "n": 400,
+    "seconds_on_cpu": 1551
+  }
+}

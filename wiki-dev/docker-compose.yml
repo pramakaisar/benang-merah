@@ -1,0 +1,13 @@
+# Local MediaWiki for trying the BenangMerah extension.
+# Start: docker compose up -d   then   ./setup.sh   then open http://localhost:8765
+services:
+  wiki:
+    image: mediawiki:1.43
+    ports:
+      - "127.0.0.1:8765:80"
+    volumes:
+      - ../mediawiki/BenangMerah:/var/www/html/extensions/BenangMerah:ro
+      - wikidata:/var/www/data
+      - ./seed:/seed:ro
+volumes:
+  wikidata:

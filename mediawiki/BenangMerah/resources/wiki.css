@@ -1,0 +1,4 @@
+/* Small fixes so the reader sits well inside a MediaWiki skin. */
+.benangmerah-mount { margin-top: 1em; }
+.benangmerah-mount h3, .benangmerah-mount h4 { border: 0; padding: 0; }
+.benangmerah-mount .bm-meters { top: 3.5rem; }

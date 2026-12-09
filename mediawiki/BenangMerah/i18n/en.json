@@ -1,0 +1,8 @@
+{
+	"@metadata": { "authors": [ "Prama Kaisar" ] },
+	"benangmerah": "Common threads",
+	"benangmerah-desc": "Shows what wikithon entries in different local languages have in common. People name the groups; every change is a page revision.",
+	"benangmerah-list-intro": "Choose a set of entries to read.",
+	"benangmerah-none": "No sets yet. Run the Benang Merah builder to create one.",
+	"benangmerah-missing": "There is no set called \"$1\"."
+}

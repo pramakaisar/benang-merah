@@ -1,0 +1,29 @@
+Benang Merah
+Copyright (c) 2026 Prama Kaisar. All rights reserved.
+
+This project is not open source yet. It will be released under
+GPL-2.0-or-later, the same licence as MediaWiki, when the Mozilla Foundation
+Fellowship 2027 application it was built for is submitted. Until this file
+changes, these terms apply.
+
+1. You may read the code, run it on your own machine, and look at the demo, in
+   order to review or evaluate the project.
+
+2. Credit is required. If you show, quote, describe, present, screenshot or
+   build on any part of this project (code, design, text, method, sample data
+   or results), you must name "Prama Kaisar" as the author and link to
+   https://github.com/pramakaisar/benang-merah in a place people will see.
+
+3. You may not copy, republish, change and share, deploy for others, or sell
+   this project or any part of it without written permission from Prama Kaisar.
+
+4. You may not present this project or any part of it as your own work.
+
+Parts made by other people keep their own licences:
+- Fonts in web/fonts and mediawiki/BenangMerah/resources/fonts: Besley and
+  Atkinson Hyperlegible Next, SIL Open Font License 1.1.
+- data/external/nusax: NusaX (Winata et al., 2023), github.com/IndoNLP/nusax.
+- data/external/nusawrites: NusaWrites (Cahyawijaya et al., 2023),
+  github.com/IndoNLP/nusa-writes.
+
+The project is provided as it is, with no warranty of any kind.
