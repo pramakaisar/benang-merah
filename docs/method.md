@@ -22,7 +22,7 @@ regional news reports:
   policy dialogues turn the ideas into a policy brief for government.
 - An entry is written in a local language, and the writer adds Indonesian and
   English versions. Entries are short: about 100 to 300 words.
-- A wikithon in Bali draws 300 to 850 entries. Other regions draw fewer.
+- A wikithon in Bali draws more than 300 entries (306 in Wisya Wisata).
 - Jurors include government officials. They read every entry and say they do it
   outside office hours. Staff pre-screen to help.
 - The policy brief is drafted from the winners' ideas.

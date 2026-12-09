@@ -47,12 +47,12 @@ h1 { font-weight: 800; font-size: clamp(2.3rem, 6.4vw, 5.6rem); line-height: 1; 
 .chart figcaption span { color: #cfd6e8; max-width: 62ch; }
 .chart figcaption small { color: #9fa9c6; font-size: .85rem; white-space: nowrap; }
 
-/* 850 entries */
+/* one wikithon's entries */
 .night { background: var(--night); color: #dfe4f1; padding-top: clamp(3rem, 7vw, 6rem); padding-bottom: clamp(3rem, 7vw, 6rem); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: center; }
 .night h2 { color: #fff; max-width: 17ch; }
 .night p { max-width: 46ch; margin: 0 0 1rem; color: #c8d0e4; }
 .night p.strong { color: #fff; font-weight: 600; font-size: 1.1rem; }
-.field { display: grid; grid-template-columns: repeat(50, 1fr); gap: 5px 3px; }
+.field { display: grid; grid-template-columns: repeat(34, 1fr); gap: 6px 4px; }
 .field i { display: block; aspect-ratio: 1 / 2.6; border-radius: 2px; background: #5b678f; }
 .field i.w { background: var(--thread); box-shadow: 0 0 0 2px rgba(179, 35, 28, .35); }
 
@@ -172,7 +172,7 @@ figure.shot figcaption { font-size: .88rem; color: var(--indigo-2); margin-top: 
   .chart img { aspect-ratio: 1.42 / 1; object-position: 50% 75%; }
   .chart figcaption { grid-template-columns: 1fr; }
   .chart figcaption small { white-space: normal; }
-  .field { grid-template-columns: repeat(34, 1fr); gap: 4px 2px; }
+  .field { grid-template-columns: repeat(18, 1fr); gap: 5px 3px; }
   .sample { grid-template-columns: minmax(0, 1fr); }
   .g-bug, .g-mak, .g-bjn { grid-column: 1 / -1; }
   .voice, .voice:nth-child(n+4) { grid-column: 1 / -1; }

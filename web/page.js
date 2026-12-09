@@ -8,7 +8,7 @@
     chart_b: 'Peta laut Nusantara, ditulis dalam bahasa Bugis sekitar tahun 1820.',
     chart_s: 'Pelaut Bugis memetakan pulau-pulau ini dalam bahasa mereka sendiri dua ratus tahun lalu. Dalam uji kami, sebuah model AI yang banyak dipakai hanya berhasil mencocokkan kalimat Bugis dengan padanan Indonesianya satu dari tiga kali.',
     chart_c: 'Perpustakaan Universitas Utrecht. Domain publik.',
-    night_h: 'Satu wikithon di Bali bisa menghasilkan 850 entri. Juri membaca semuanya.',
+    night_h: 'Satu wikithon di Bali bisa menghasilkan lebih dari 300 entri. Juri membaca semuanya.',
     night_p1: 'Setiap tanda di sini adalah satu entri. Di balik tiap entri ada seorang anak muda yang duduk dan menulis, dalam bahasa ibunya, apa yang perlu berubah di tempat tinggalnya.',
     night_p2: 'Juri membacanya, sering di luar jam kerja. Lalu risalah kebijakan untuk pemerintah disusun dari entri pemenang.',
     night_p3: 'Benang Merah juga untuk semua entri lainnya: apa yang dikatakan semuanya bersama-sama, dengan kata-kata aslinya.',
@@ -35,7 +35,7 @@
     fact2: 'Pembaca ini juga untuk entri lainnya: apa yang dikatakan semuanya bersama-sama, dengan kata-kata aslinya.',
     reader_h: 'Satu pertanyaan, diajukan di empat wiki',
     sample_h: 'Ini entri contoh',
-    sample_p: 'Ke-65 entri di sini ditulis untuk demo ini, berdasarkan pertanyaan yang pernah diajukan BASAibu Wiki secara terbuka, dan dicocokkan dengan tulisan penutur asli. Entri asli milik penulisnya dan tetap berada di wiki.',
+    sample_p: 'Ke-65 entri di sini ditulis untuk demo ini, berdasarkan pertanyaan yang pernah diajukan BASAibu Wiki secara terbuka, dan kata-katanya dicocokkan dengan korpus tulisan penutur asli. Entri asli milik penulisnya dan tetap berada di wiki.',
     m_h: 'Yang kami ukur sebelum memercayai mesin',
     m_p1: 'Ujinya: ambil satu kalimat dalam satu bahasa. Dari 400 kalimat dalam bahasa lain, bisakah metode ini memilih kalimat yang artinya sama? Kalimatnya dari NusaX, tempat penutur asli menerjemahkan 400 teks yang sama. Setiap angka adalah bagian kalimat yang dicocokkan dengan benar.',
     m_p2: 'Ada tiga hal yang menonjol. Bahasa Bugis jauh lebih sulit daripada Bali, Banjar, atau Jawa bagi semua metode. Sebuah model kecil yang banyak dipakai hanya berhasil mencocokkan kalimat Bugis dengan padanan Indonesianya sekitar satu dari tiga kali. Dan sekadar menghitung huruf yang sama hasilnya setara dengan semua model neural di sini, karena terjemahan ini memakai nama dan kata serapan yang sama. Entri sungguhan dengan topik yang sama jauh lebih sedikit berbagi kata, jadi pembaca ini menggabungkan beberapa metode dan manusia tetap memegang kendali.',
@@ -98,10 +98,10 @@
   var LNAME = { en: { ban: 'Balinese', bug: 'Bugis', mak: 'Makassarese', bjn: 'Banjar', sas: 'Sasak' }, id: { ban: 'Bali', bug: 'Bugis', mak: 'Makassar', bjn: 'Banjar', sas: 'Sasak' } };
   var VOICES = ['bali-07', 'sulsel-02', 'sulsel-14', 'kalsel-13', 'ntb-08'];
 
-  // 850 marks: one wikithon's entries. A few are lit: the ones a brief is usually drafted from.
+  // 306 marks: the entries of one Bali wikithon (Wisya Wisata). A few are lit: the ones a brief is drafted from.
   (function field() {
-    var el = document.getElementById('field'), html = '', lit = { 137: 1, 402: 1, 688: 1 };
-    for (var i = 0; i < 850; i++) html += lit[i] ? '<i class="w"></i>' : '<i></i>';
+    var el = document.getElementById('field'), html = '', lit = { 41: 1, 150: 1, 263: 1 };
+    for (var i = 0; i < 306; i++) html += lit[i] ? '<i class="w"></i>' : '<i></i>';
     el.innerHTML = html;
   })();
 
@@ -192,7 +192,7 @@
     },
     id: {
       before: 'sebelum dilatih', after: 'sesudah dilatih',
-      p1: function (d) { return 'Kami mengambil model kecil yang hanya berhasil mencocokkan kalimat Bugis ' + pct(d.before.buginese) + ' dari seluruh percobaan, lalu melatihnya dengan ' + d.pairs_per_language + ' pasang kalimat terjemahan per bahasa dari NusaX. Pelatihannya memakan waktu sekitar ' + d.minutes + ' menit di laptop tanpa GPU. Pada ' + d.test_sentences + ' kalimat uji yang belum pernah dilihatnya, model itu kini mencocokkan kalimat Bugis dengan benar ' + pct(d.after.buginese) + '. Tiga kali pelatihan dengan angka acak berbeda menghasilkan ' + d.after_bugis_seeds.map(pct1).join(', ') + '.'; },
+      p1: function (d) { return 'Kami mengambil model kecil yang hanya berhasil mencocokkan kalimat Bugis ' + pct(d.before.buginese) + ' dari seluruh percobaan, lalu melatihnya dengan ' + d.pairs_per_language + ' pasang kalimat terjemahan per bahasa dari NusaX. Pelatihannya memakan waktu sekitar ' + d.minutes + ' menit di laptop tanpa GPU. Pada ' + d.test_sentences + ' kalimat uji yang belum pernah dilihatnya, model itu kini mencocokkan kalimat Bugis dengan benar ' + pct(d.after.buginese) + '. Tiga kali pelatihan dengan angka acak berbeda menghasilkan ' + d.after_bugis_seeds.map(function (v) { return pct1(v).replace('.', ','); }).join('; ') + '.'; },
       p2: function (d) { var c = d.curve.filter(function (x) { return x.pairs === 50; })[0]; return 'Ternyata tidak perlu banyak data Bugis. Tanpa satu pun pasangan kalimat Bugis, hanya Bali, Banjar, dan Jawa, hasilnya ' + pct(Math.min.apply(null, d.held_out_bugis)) + ' sampai ' + pct(Math.max.apply(null, d.held_out_bugis)) + ' dalam tiga kali pelatihan. Dengan 50 pasang kalimat Bugis saja, hasilnya ' + pct(c.bugis) + ', dan 50 pasang yang sama menaikkan hasil bahasa Bali dari ' + pct(d.curve[0].balinese) + ' menjadi ' + pct(c.balinese) + '. Apa yang dipelajari model dari satu bahasa terbawa ke bahasa lainnya.'; },
       p3: 'Ini paling penting bagi bahasa Makassar dan Sasak, yang sama sekali belum punya kumpulan uji terjemahan. Beberapa ratus pasang kalimat sudah sangat berarti, dan setiap entri wikithon sudah membawa satu pasang: teks bahasa daerah dan versi Indonesia dari penulisnya.',
       p4: function (d) { return 'Sebagai pembanding: BGE-M3, model yang sekitar lima kali lebih besar, mendapat ' + pct(d.bigger_models['BGE-M3']) + ' pada uji Bugis yang sama tanpa dilatih.'; },

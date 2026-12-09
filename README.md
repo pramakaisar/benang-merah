@@ -66,7 +66,7 @@ notice and credit Prama Kaisar. See [LICENSE](LICENSE).
 
 BASAibu Wiki runs wikithons in Bali, South Sulawesi, South Kalimantan, West Nusa
 Tenggara and Java. Young people write policy proposals in Balinese, Bugis,
-Makassarese, Banjar, Sasak and Javanese. One wikithon in Bali draws 300 to 850
+Makassarese, Banjar, Sasak and Javanese. One wikithon in Bali draws more than 300
 entries. Jurors read every entry, often outside office hours, and the policy
 brief that goes to government is drafted from the winning entries.
 
