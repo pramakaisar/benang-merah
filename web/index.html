@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Benang Merah: the common thread across wikithon entries</title>
 <meta name="description" content="A reader for MediaWiki that shows what wikithon entries in Balinese, Bugis, Makassarese, Banjar and Sasak have in common, and leaves the judging to people.">
+<meta property="og:title" content="Benang Merah: the common thread across wikithon entries">
+<meta property="og:description" content="Young Indonesians write policy proposals in their mother tongues. This reader shows what they say together, and leaves the judging to people.">
+<meta property="og:image" content="https://pramakaisar.github.io/benang-merah/img/bugis-chart-s.webp">
+<meta name="theme-color" content="#1a2547">
 <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="app.css?v=8">
-<link rel="stylesheet" href="page.css?v=8">
+<link rel="stylesheet" href="app.css?v=9">
+<link rel="stylesheet" href="page.css?v=9">
 </head>
 <body class="bm-page">
 
@@ -16,8 +20,9 @@
   <nav aria-label="Page">
     <a href="#reader" data-t="nav_reader">The reader</a>
     <a href="#measured" data-t="nav_measured">What we measured</a>
+    <a href="#trained" data-t="nav_trained" hidden>What we trained</a>
     <a href="#wiki" data-t="nav_wiki">Inside the wiki</a>
-    <a href="#questions" data-t="nav_questions">Open questions</a>
+    <a href="#next" data-t="nav_next">The year ahead</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
     <button data-lang="en" aria-pressed="true">English</button>
@@ -27,14 +32,40 @@
 
 <main id="top">
   <section class="hero">
-    <h1 data-t="h1">Sixty-five young people wrote about waste, in five languages. What do they agree on?</h1>
+    <h1 data-t="h1">Young Indonesians are writing policy in their mother tongues. Who reads all of it?</h1>
     <div class="hero-cols">
       <p class="lede" data-t="lede">In Indonesian, <i lang="id">menarik benang merah</i> means to pull the red thread: to find what ties many things together. Benang Merah does that for wikithon entries. It lays entries in Balinese, Bugis, Makassarese, Banjar and Sasak side by side, shows which ideas come up in every region, and keeps the ones that come up only once. People name the groups and people do the judging.</p>
-      <div class="facts">
-        <p data-t="fact1">A wikithon in Bali draws 300 to 850 entries. Jurors read every one, often outside office hours. The policy brief that goes to government is then drafted from the winning entries.</p>
-        <p data-t="fact2">This reader is for the other entries too: what all of them say together, in the words they were written in.</p>
-      </div>
+      <p class="hero-go"><a class="go" href="#reader" data-t="go_reader">Open the reader</a><a class="go quiet" href="https://github.com/pramakaisar/benang-merah" data-t="go_code">Read the code</a></p>
     </div>
+  </section>
+
+  <figure class="chart">
+    <picture>
+      <source media="(max-width: 700px)" srcset="img/bugis-chart-s.webp">
+      <img src="img/bugis-chart.webp" width="2200" height="1544" alt="A hand-drawn sea chart of the Indonesian archipelago with place names written in Bugis script">
+    </picture>
+    <svg class="stitch" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 180 4, 320 36, 500 20 S 820 6, 1000 24"/></svg>
+    <figcaption>
+      <b data-t="chart_b">A sea chart of the archipelago, written in Bugis around 1820.</b>
+      <span data-t="chart_s">Bugis sailors mapped these islands in their own language two hundred years ago. In our tests, a widely used AI model matches a Bugis sentence to its Indonesian twin one time in three.</span>
+      <small data-t="chart_c">Utrecht University Library. Public domain.</small>
+    </figcaption>
+  </figure>
+
+  <section class="night">
+    <div class="night-text">
+      <h2 data-t="night_h">One wikithon in Bali can draw 850 entries. Jurors read every one.</h2>
+      <p data-t="night_p1">Each mark here is one entry. Behind each one is a young person who sat down and wrote, in their mother tongue, what should change where they live.</p>
+      <p data-t="night_p2">Jurors read them, often outside office hours. Then the policy brief that goes to government is drafted from the winning entries.</p>
+      <p class="strong" data-t="night_p3">Benang Merah is for all the other entries too: what they say together, in the words they were written in.</p>
+    </div>
+    <div class="field" id="field" aria-hidden="true"></div>
+  </section>
+
+  <section class="voices">
+    <h2 data-t="voices_h">Listen first</h2>
+    <p class="wide" data-t="voices_p">Five entries from the sample set, one in each language, each with its writer's own translation. Some words are left as they are, because the writers chose not to translate them.</p>
+    <div class="voice-list" id="voices"></div>
   </section>
 
   <section id="reader" class="reader">
@@ -43,12 +74,35 @@
         <h2 data-t="reader_h">One question, asked on four wikis</h2>
         <ul class="questions" id="questions-list"></ul>
       </div>
-      <aside class="sample">
-        <strong data-t="sample_h">These are sample entries</strong>
-        <p data-t="sample_p">The 65 entries were written for this demo, on questions BASAibu Wiki has asked in public. They are not real submissions. Their Balinese, Bugis, Makassarese and Banjar wording was checked against text written by native speakers; the Sasak could not be, and all of it still needs a native speaker's eye. The real wikis ask robots to stay out, so nothing was copied from them. Real entries belong to their writers and stay on the wiki until the community decides otherwise.</p>
-      </aside>
+      <div class="mapwrap">
+        <div class="map">
+          <img src="img/map.svg" width="1110" height="420" alt="Map of Indonesia drawn in stitches, with Bali, South Sulawesi, South Kalimantan and West Nusa Tenggara marked">
+          <span class="pin p-kalsel" data-t="pin_kalsel">South Kalimantan</span>
+          <span class="pin p-sulsel" data-t="pin_sulsel">South Sulawesi</span>
+          <span class="pin p-bali" data-t="pin_bali">Bali</span>
+          <span class="pin p-ntb" data-t="pin_ntb">West Nusa Tenggara</span>
+        </div>
+      </div>
     </div>
+    <aside class="sample">
+      <strong data-t="sample_h">These are sample entries</strong>
+      <p data-t="sample_p">The 65 entries were written for this demo, on questions BASAibu Wiki has asked in public. They are not real submissions. Their Balinese, Bugis, Makassarese and Banjar wording was checked against text written by native speakers; the Sasak could not be, and all of it still needs a native speaker's eye. The real wikis ask robots to stay out, so nothing was copied from them. Real entries belong to their writers and stay on the wiki until the community decides otherwise.</p>
+    </aside>
     <div id="app"></div>
+  </section>
+
+  <section class="langs">
+    <div class="langs-head">
+      <h2 data-t="langs_h">These languages have been written for centuries</h2>
+      <p data-t="langs_p">Balinese on palm leaf. Bugis in the diary of a king. Makassarese in a script of its own. Banjar and Sasak makers put their patterns into cloth. Today young people write these same languages on a wiki, about waste, floods and schools. Most AI models were never taught to read them.</p>
+    </div>
+    <div class="gallery">
+      <figure class="g-ban"><img src="img/lang-ban.webp" width="1330" height="500" loading="lazy" alt="Two palm leaves inscribed with Balinese script"><figcaption><b data-t="cap_ban_b">Balinese</b> <span data-t="cap_ban">Palm-leaf manuscript (lontar) from Sawan village, Bali. Photo by Eka343, CC BY-SA 4.0, cropped.</span></figcaption></figure>
+      <figure class="g-bug"><img src="img/lang-bug.webp" width="1040" height="800" loading="lazy" alt="An open diary with dense handwriting in Lontara script and red Arabic headings"><figcaption><b data-t="cap_bug_b">Bugis</b> <span data-t="cap_bug">Diary of Sultan Ahmad as-Salih of Boné, entries for January and February 1789, in Lontara script. British Library. Public domain.</span></figcaption></figure>
+      <figure class="g-mak"><img src="img/lang-mak.webp" width="1180" height="900" loading="lazy" alt="Two manuscript pages in Makasar script with chapter marks in red"><figcaption><b data-t="cap_mak_b">Makassarese</b> <span data-t="cap_mak">Hikayat Amir Hamzah in Makasar script, late 18th or early 19th century. British Library. Public domain.</span></figcaption></figure>
+      <figure class="g-bjn"><img src="img/lang-bjn.webp" width="1400" height="933" loading="lazy" alt="Four lengths of sasirangan cloth in yellow, indigo, green and magenta"><figcaption><b data-t="cap_bjn_b">Banjar</b> <span data-t="cap_bjn">Sasirangan cloth from South Kalimantan. Photo by Ezagren, CC BY-SA 4.0, cropped.</span></figcaption></figure>
+      <figure class="g-sas"><img src="img/lang-sas.webp" width="1700" height="620" loading="lazy" alt="Black cloth woven with gold and coloured thread in geometric patterns"><figcaption><b data-t="cap_sas_b">Sasak</b> <span data-t="cap_sas">Weaving from Lombok. Photo by Rollan Budi, CC BY-SA 2.0, cropped.</span></figcaption></figure>
+    </div>
   </section>
 
   <section id="measured" class="prose">
@@ -64,14 +118,24 @@
         <p class="small" data-t="m_note">Measured on a laptop CPU with core/evaluate_languages.py. NusaX test set, 400 sentences per language. This test is easier than real entries, so read the numbers as a best case.</p>
       </div>
     </div>
+  </section>
 
-    <h3 data-t="how_h">So the reader leans on people in four places</h3>
-    <ol class="how">
-      <li><b data-t="how1_b">The bridge is the writer's own translation.</b> <span data-t="how1">Every wikithon entry already carries its writer's Indonesian and English versions. The machine compares those first, and the original text second. On the sample set, sorting by the original text alone placed 43 of 62 entries correctly. Sorting by the writer's own Indonesian version placed 56. No machine translation is shown anywhere.</span></li>
-      <li><b data-t="how2_b">People name the groups.</b> <span data-t="how2">On the first pass the machine only proposes drafts. A person merges them and writes one plain sentence per group. On the second pass the machine sorts every entry against those sentences. Of the 65 sample entries, 57 landed where their writer intended, 3 were held back as lone voices, 3 were misplaced but flagged for a person, and 2 were misplaced with no flag.</span></li>
-      <li><b data-t="how3_b">Doubt is shown, not hidden.</b> <span data-t="how3">A weak match is flagged for a person. An entry close to nothing stays a lone voice and is put early in the reading order.</span></li>
-      <li><b data-t="how4_b">A person's change always wins.</b> <span data-t="how4">Move an entry or rename a group and it is saved as a wiki revision with your name on it. The machine never moves it back.</span></li>
-    </ol>
+  <section id="trained" class="prose trained" hidden>
+    <h2 data-t="t_h">Then we taught a small model to read Bugis</h2>
+    <div class="cols">
+      <div id="ft-text"></div>
+      <div id="ft-charts"></div>
+    </div>
+  </section>
+
+  <section class="prose people">
+    <h2 data-t="how_h">The reader leans on people in four places</h2>
+    <div class="how">
+      <div><h3 data-t="how1_b">The bridge is the writer's own translation.</h3><p data-t="how1">Every wikithon entry already carries its writer's Indonesian and English versions. The machine compares those first, and the original text second. On the sample set, sorting by the original text alone placed 43 of 62 entries correctly. Sorting by the writer's own Indonesian version placed 56. No machine translation is shown anywhere.</p></div>
+      <div><h3 data-t="how2_b">People name the groups.</h3><p data-t="how2">On the first pass the machine only proposes drafts. A person merges them and writes one plain sentence per group. On the second pass the machine sorts every entry against those sentences. Of the 65 sample entries, 57 landed where their writer intended, 3 were held back as lone voices, 3 were misplaced but flagged for a person, and 2 were misplaced with no flag.</p></div>
+      <div><h3 data-t="how3_b">Doubt is shown, not hidden.</h3><p data-t="how3">A weak match is flagged for a person. An entry close to nothing stays a lone voice and is put early in the reading order.</p></div>
+      <div><h3 data-t="how4_b">A person's change always wins.</h3><p data-t="how4">Move an entry or rename a group and it is saved as a wiki revision with your name on it. The machine never moves it back.</p></div>
+    </div>
   </section>
 
   <section id="wiki" class="prose">
@@ -81,17 +145,22 @@
         <p data-t="w_p1">The reader above is the same code that runs as a MediaWiki extension. It adds one special page and one tag that can sit on any wikithon page. It needs no search server, no GPU and no outside AI service, because BASAibu's wikis run on ordinary hosting.</p>
         <p data-t="w_p2">Groups and changes live in normal wiki pages. That means history, diffs, undo, watchlists and page protection work on day one, and the community's rules for who may edit apply here as well.</p>
         <p data-t="w_p3">Entry text is read through the wiki's own API by a script the wiki's staff run. Nothing is sent to a third party.</p>
-        <pre><code>git clone &lt;this repository&gt;
-cd wiki-dev &amp;&amp; docker compose up -d &amp;&amp; ./setup.sh
+        <pre><code>git clone https://github.com/pramakaisar/benang-merah
+cd benang-merah/wiki-dev &amp;&amp; docker compose up -d &amp;&amp; ./setup.sh
 python core/fetch_wiki.py http://localhost:8765 data/from_wiki.json
 python core/build.py data/from_wiki.json out.json
-python core/push_wiki.py out.json "Waste 2026"</code></pre>
+python core/push_wiki.py http://localhost:8765 out.json "Waste 2026"</code></pre>
       </div>
-      <figure>
+      <figure class="shot">
         <img src="img/in-mediawiki.png" alt="The Benang Merah reader running as Special:BenangMerah inside a MediaWiki site" loading="lazy">
         <figcaption data-t="w_cap">Special:BenangMerah on a local MediaWiki 1.43. Each change to a group is a revision of an ordinary page.</figcaption>
       </figure>
     </div>
+  </section>
+
+  <section class="motto">
+    <p class="motto-line" lang="kaw">Bhinneka Tunggal Ika</p>
+    <p class="motto-text" data-t="motto">Different, yet one. Indonesia's motto was written in Old Javanese in the 14th century. The country has more than 700 local languages. They do not need to become one language to be heard together.</p>
   </section>
 
   <section id="questions" class="prose">
@@ -106,19 +175,30 @@ python core/push_wiki.py out.json "Waste 2026"</code></pre>
       <li data-t="q6">If entries ever help train a language model, who says yes, and what comes back to the writers?</li>
     </ul>
   </section>
+
+  <section id="next" class="prose next">
+    <h2 data-t="n_h">What a fellowship year is for</h2>
+    <ol class="steps">
+      <li><h3 data-t="n1_b">Listen</h3><p data-t="n1">Sit with writers, staff and jurors on each wiki. Take the six questions above to them before writing more code. What they say decides what gets built.</p></li>
+      <li><h3 data-t="n2_b">Measure with speakers</h3><p data-t="n2">Nobody has tested how well machines read Makassarese or Sasak. Build a small test set with native speakers, with their consent, and publish it so others can use it.</p></li>
+      <li><h3 data-t="n3_b">Train with consent</h3><p data-t="n3">Every entry already holds a matched pair: the local text and its writer's own Indonesian. Where writers agree, those pairs can teach a small open model to read their language better.</p></li>
+      <li><h3 data-t="n4_b">Hand it over</h3><p data-t="n4">Install the extension on the wikis, document it in Indonesian, and leave it running on BASAibu's own hosting, maintained by their own team.</p></li>
+    </ol>
+  </section>
 </main>
 
 <footer class="foot">
   <div>
     <p data-t="f1">Built by Prama Kaisar as proof of work for the Mozilla Foundation Fellowship 2027, in answer to the challenge set by BASAibu Wiki. This is an independent project. BASAibu Wiki has not reviewed or endorsed it.</p>
     <p data-t="f2">Code: © 2026 Prama Kaisar. Any use or mention must credit Prama Kaisar. It will be released under GPL-2.0-or-later, the same licence as MediaWiki, when the fellowship application is submitted. Fonts: Besley and Atkinson Hyperlegible Next, both under the SIL Open Font License.</p>
+    <p data-t="f4"><b>Images.</b> Bugis chart of the archipelago, about 1820: Utrecht University Library, public domain. Lontar from Sawan: Eka343, CC BY-SA 4.0. Diary of the Sultan of Boné and Hikayat Amir Hamzah: British Library, public domain. Sasirangan: Ezagren, CC BY-SA 4.0. Sasak weaving: Rollan Budi, CC BY-SA 2.0. All via Wikimedia Commons, cropped. Map shapes: Natural Earth, public domain.</p>
   </div>
   <div>
     <p data-t="f3"><b>Sources.</b> Wikithon process and numbers: BASAibu Annual Report 2025; SMERU endline evaluation (2023); regional news reports of the Bali Lestari, Wisya Wisata, Aguron-guron and Ngirangin Malanjaran wikithons. Language test: NusaX (Winata et al., 2023). Models: multilingual-e5, LaBSE, BGE-M3. On summaries that lose minority views: Small et al. (2023); Zhu et al. (2025).</p>
   </div>
 </footer>
 
-<script src="app.js?v=8"></script>
-<script src="page.js?v=8"></script>
+<script src="app.js?v=9"></script>
+<script src="page.js?v=9"></script>
 </body>
 </html>

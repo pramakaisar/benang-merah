@@ -4,3 +4,5 @@ data/from_wiki*.json
 data/eval.log
 wiki-dev/seed/
 __pycache__/
+private/
+models/
