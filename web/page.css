@@ -131,6 +131,7 @@ h1 { font-weight: 800; font-size: clamp(2.3rem, 6.4vw, 5.6rem); line-height: 1; 
 .ft-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; }
 .ft-bar i.b { background: var(--indigo-2); opacity: .45; }
 .ft-bar i.a { background: var(--thread); height: 45%; top: 27.5%; bottom: auto; }
+.ft-bar i.a.full { height: auto; top: 0; bottom: 0; }
 .ft-row b { font-variant-numeric: tabular-nums; text-align: right; }
 .ft-key { display: flex; gap: 1.2rem; font-size: .85rem; color: var(--indigo-2); margin-bottom: .8rem; }
 .ft-key i { display: inline-block; width: 1.4rem; height: .55rem; border-radius: 2px; margin-right: .35rem; vertical-align: middle; }

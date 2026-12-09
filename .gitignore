@@ -6,3 +6,4 @@ wiki-dev/seed/
 __pycache__/
 private/
 models/
+*.lock

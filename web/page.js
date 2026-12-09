@@ -172,6 +172,63 @@
       document.getElementById('app').scrollIntoView();
     }
   });
+  // What we trained: numbers come from data/finetune.json (written by core/export_finetune.py)
+  var ft = null;
+  var pct = function (v) { return Math.round(v * 100) + '%'; };
+  var pct1 = function (v) { return (Math.round(v * 1000) / 10) + '%'; };
+  var FT = {
+    en: {
+      before: 'before training', after: 'after training',
+      p1: function (d) { return 'We took the small model that matched Bugis correctly ' + pct(d.before.buginese) + ' of the time and trained it on ' + d.pairs_per_language + ' translated sentence pairs per language from NusaX. It took about ' + d.minutes + ' minutes on a laptop with no GPU. On ' + d.test_sentences + ' test sentences it had never seen, it now matches Bugis correctly ' + pct(d.after.buginese) + ' of the time. Three runs with different random seeds gave ' + d.after_bugis_seeds.map(pct1).join(', ') + '.'; },
+      p2: function (d) { var c = d.curve.filter(function (x) { return x.pairs === 50; })[0]; return 'It did not need much Bugis. With no Bugis pairs at all, only Balinese, Banjar and Javanese, it reached ' + d.held_out_bugis.map(pct).join(' and ') + ' in two runs. With just 50 Bugis pairs and nothing else it reached ' + pct(c.bugis) + ', and those same 50 pairs lifted Balinese from ' + pct(d.curve[0].balinese) + ' to ' + pct(c.balinese) + '. So a large part of the gain is the model learning the matching task itself, and a smaller part is learning Bugis.'; },
+      p3: 'That matters most for Makassarese and Sasak, which have no translated test set at all. A few hundred pairs go a long way, and every wikithon entry already carries one: the local text and its writer\'s own Indonesian.',
+      p4: function (d) { return 'For scale: BGE-M3, a model about five times larger, scores ' + pct(d.bigger_models['BGE-M3']) + ' on the same Bugis test without training.'; },
+      limits: 'Limits. The test sentences are reviews, the same kind of text the model trained on, so this is a best case. Wikithon entries are about policy. The reader on this page still uses BGE-M3, and the trained model is not published.',
+      check: function (c) { return 'On the 65 sample entries about waste, which the model never trained on, matching each entry to its writer\'s own Indonesian version went from ' + c.before_top1 + ' of ' + c.n + ' before training to ' + c.after_top1 + ' of ' + c.n + ' after.'; },
+      h_lang: 'Matching each language to Indonesian', h_curve: 'How many Bugis pairs does it take?',
+      curve_note: 'Trained on Bugis pairs only. 0 is the untouched model.',
+      pairs: function (n) { return n === 0 ? 'no training' : n + ' pairs'; },
+      repro: 'Reproduce it: python core/finetune.py, then python tests/check_finetune.py.'
+    },
+    id: {
+      before: 'sebelum dilatih', after: 'sesudah dilatih',
+      p1: function (d) { return 'Kami mengambil model kecil yang hanya berhasil mencocokkan kalimat Bugis ' + pct(d.before.buginese) + ' dari seluruh percobaan, lalu melatihnya dengan ' + d.pairs_per_language + ' pasang kalimat terjemahan per bahasa dari NusaX. Pelatihannya memakan waktu sekitar ' + d.minutes + ' menit di laptop tanpa GPU. Pada ' + d.test_sentences + ' kalimat uji yang belum pernah dilihatnya, model itu kini mencocokkan kalimat Bugis dengan benar ' + pct(d.after.buginese) + '. Tiga kali pelatihan dengan angka acak berbeda menghasilkan ' + d.after_bugis_seeds.map(pct1).join(', ') + '.'; },
+      p2: function (d) { var c = d.curve.filter(function (x) { return x.pairs === 50; })[0]; return 'Ternyata tidak perlu banyak data Bugis. Tanpa satu pun pasangan kalimat Bugis, hanya Bali, Banjar, dan Jawa, hasilnya ' + d.held_out_bugis.map(pct).join(' dan ') + ' dalam dua kali pelatihan. Dengan 50 pasang kalimat Bugis saja, hasilnya ' + pct(c.bugis) + ', dan 50 pasang yang sama menaikkan hasil bahasa Bali dari ' + pct(d.curve[0].balinese) + ' menjadi ' + pct(c.balinese) + '. Jadi sebagian besar kenaikan berasal dari model yang belajar tugas mencocokkan itu sendiri, dan sebagian kecil dari belajar bahasa Bugis.'; },
+      p3: 'Ini paling penting bagi bahasa Makassar dan Sasak, yang sama sekali belum punya kumpulan uji terjemahan. Beberapa ratus pasang kalimat sudah sangat berarti, dan setiap entri wikithon sudah membawa satu pasang: teks bahasa daerah dan versi Indonesia dari penulisnya.',
+      p4: function (d) { return 'Sebagai pembanding: BGE-M3, model yang sekitar lima kali lebih besar, mendapat ' + pct(d.bigger_models['BGE-M3']) + ' pada uji Bugis yang sama tanpa dilatih.'; },
+      limits: 'Batasan. Kalimat ujinya berupa ulasan, jenis teks yang sama dengan data latihnya, jadi ini keadaan terbaik. Entri wikithon membahas kebijakan. Pembaca di halaman ini masih memakai BGE-M3, dan model hasil latihan belum diterbitkan.',
+      check: function (c) { return 'Pada 65 entri contoh tentang sampah, yang tidak pernah dipakai untuk melatih, pencocokan tiap entri dengan versi Indonesia penulisnya naik dari ' + c.before_top1 + ' dari ' + c.n + ' sebelum dilatih menjadi ' + c.after_top1 + ' dari ' + c.n + ' sesudahnya.'; },
+      h_lang: 'Mencocokkan tiap bahasa dengan bahasa Indonesia', h_curve: 'Berapa pasang kalimat Bugis yang dibutuhkan?',
+      curve_note: 'Dilatih hanya dengan pasangan kalimat Bugis. Angka 0 adalah model yang belum disentuh.',
+      pairs: function (n) { return n === 0 ? 'belum dilatih' : n + ' pasang'; },
+      repro: 'Cara mengulanginya: python core/finetune.py, lalu python tests/check_finetune.py.'
+    }
+  };
+  ID.t_h = 'Lalu kami mengajari sebuah model kecil membaca bahasa Bugis';
+  function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  window.bmTrained = function (l) {
+    if (!ft) return;
+    var t = FT[l] || FT.en, d = ft;
+    var text = '<p class="ft-big"><b>' + pct(d.before.buginese) + '</b><span>' + t.before + '</span><b class="after">' + pct(d.after.buginese) + '</b><span>' + t.after + '</span></p>' +
+      [t.p1(d), t.p2(d), t.p3, t.p4(d)].map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
+      (d.sample_check ? '<p>' + esc(t.check(d.sample_check)) + '</p>' : '') +
+      '<p class="small">' + esc(t.limits) + ' ' + esc(t.repro) + '</p>';
+    document.getElementById('ft-text').innerHTML = text;
+    var rows = ['buginese', 'balinese', 'banjarese', 'javanese'].map(function (k) {
+      return '<div class="ft-row"><span>' + LN[l][k] + '</span><div class="ft-bar"><i class="b" style="width:' + d.before[k] * 100 + '%"></i><i class="a" style="width:' + d.after[k] * 100 + '%"></i></div><b>' + pct(d.after[k]) + '</b></div>';
+    }).join('');
+    var curve = d.curve.map(function (c) {
+      return '<div class="ft-row"><span>' + t.pairs(c.pairs) + '</span><div class="ft-bar"><i class="a full" style="width:' + c.bugis * 100 + '%"></i></div><b>' + pct(c.bugis) + '</b></div>';
+    }).join('');
+    document.getElementById('ft-charts').innerHTML =
+      '<div class="ft-chart"><h3>' + t.h_lang + '</h3><p class="ft-key"><span><i style="background:var(--indigo-2);opacity:.45"></i>' + t.before + '</span><span><i style="background:var(--thread)"></i>' + t.after + '</span></p>' + rows + '</div>' +
+      '<div class="ft-chart"><h3>' + t.h_curve + '</h3>' + curve + '<p class="small">' + t.curve_note + '</p></div>';
+    document.getElementById('trained').hidden = false;
+    var nav = document.querySelector('.top nav a[href="#trained"]'); if (nav) nav.hidden = false;
+  };
+  LN.en.javanese = 'Javanese'; LN.id.javanese = 'Jawa';
+  fetch('data/finetune.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (d) { ft = d; window.bmTrained(lang); } }).catch(function () {});
+
   setLang(lang);
   window.bmPage = { dyn: dyn, setLang: setLang };
 })();
