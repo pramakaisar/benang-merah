@@ -62,7 +62,10 @@ by hand, and keep those changes on the next run.
 **Not open source yet.** Copyright © 2026 Prama Kaisar, all rights reserved.
 You may read and run the code to review it. If you show, quote, describe or
 build on any part of this project, you must credit **Prama Kaisar** and link to
-this repository. See [LICENSE](LICENSE). The code will be released under
+this repository. This is Prama Kaisar's submission for the Mozilla Foundation
+Fellowship 2027: nobody else may submit it, or work built on or modelled on it,
+to that fellowship or any other fellowship, grant or competition. See
+[LICENSE](LICENSE). The code will be released under
 GPL-2.0-or-later, the same licence as MediaWiki, when the fellowship
 application is submitted.
 
