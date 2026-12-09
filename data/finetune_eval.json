@@ -1651,6 +1651,1893 @@
    },
    "seconds_training": 791,
    "seconds_total": 984
+  },
+  "no-buginese-seed2": {
+   "config": {
+    "base_model": "intfloat/multilingual-e5-small",
+    "train_langs": [
+     "balinese",
+     "banjarese",
+     "javanese"
+    ],
+    "pairs": "all",
+    "subset": {},
+    "training_pairs": 1500,
+    "epochs": 2,
+    "seed": 2,
+    "batch_size": 32,
+    "lr": 5e-05,
+    "temperature": 0.05,
+    "max_tokens_in_training": 64,
+    "word_table_trained": false,
+    "selection": "best mean top-1 on VALID over indonesian, balinese, banjarese, javanese",
+    "threads": 6
+   },
+   "steps": 94,
+   "pairs_shown": 3000,
+   "valid_history": [
+    {
+     "step": 0,
+     "epoch": 0.0,
+     "valid_top1": 0.9342,
+     "valid_loss": 2.8223
+    },
+    {
+     "step": 23,
+     "epoch": 0.49,
+     "valid_top1": 0.9925,
+     "valid_loss": 0.0565
+    },
+    {
+     "step": 46,
+     "epoch": 0.98,
+     "valid_top1": 0.9992,
+     "valid_loss": 0.0193
+    },
+    {
+     "step": 69,
+     "epoch": 1.47,
+     "valid_top1": 0.9992,
+     "valid_loss": 0.0146
+    },
+    {
+     "step": 92,
+     "epoch": 1.96,
+     "valid_top1": 0.9992,
+     "valid_loss": 0.0125
+    },
+    {
+     "step": 94,
+     "epoch": 2.0,
+     "valid_top1": 0.9992,
+     "valid_loss": 0.0125
+    }
+   ],
+   "kept": {
+    "step": 92,
+    "epoch": 1.96,
+    "valid_top1": 0.9992,
+    "valid_loss": 0.0125
+   },
+   "test": {
+    "n": 400,
+    "pairs": {
+     "indonesian": {
+      "balinese": 0.99,
+      "buginese": 0.8525,
+      "banjarese": 0.9925,
+      "javanese": 1.0
+     },
+     "balinese": {
+      "indonesian": 0.985,
+      "buginese": 0.825,
+      "banjarese": 0.96,
+      "javanese": 0.9775
+     },
+     "buginese": {
+      "indonesian": 0.865,
+      "balinese": 0.83,
+      "banjarese": 0.795,
+      "javanese": 0.865
+     },
+     "banjarese": {
+      "indonesian": 0.9925,
+      "balinese": 0.955,
+      "buginese": 0.8325,
+      "javanese": 0.9825
+     },
+     "javanese": {
+      "indonesian": 1.0,
+      "balinese": 0.975,
+      "buginese": 0.8525,
+      "banjarese": 0.975
+     }
+    },
+    "summary": {
+     "mean_local_to_indonesian": 0.9606,
+     "mean_indonesian_to_local": 0.9587,
+     "mean_local_to_local": 0.9021,
+     "mean_all_directions": 0.9251,
+     "buginese_to_indonesian": 0.865,
+     "indonesian_to_buginese": 0.8525,
+     "mean_buginese_any_direction": 0.8397
+    }
+   },
+   "seconds_training": 809,
+   "seconds_total": 1023
+  },
+  "pairs-indonesian": {
+   "config": {
+    "base_model": "intfloat/multilingual-e5-small",
+    "train_langs": [
+     "balinese",
+     "buginese",
+     "banjarese",
+     "javanese"
+    ],
+    "pairs": "indonesian",
+    "subset": {},
+    "training_pairs": 2000,
+    "epochs": 2,
+    "seed": 0,
+    "batch_size": 32,
+    "lr": 5e-05,
+    "temperature": 0.05,
+    "max_tokens_in_training": 64,
+    "word_table_trained": false,
+    "selection": "best mean top-1 on VALID over indonesian, balinese, buginese, banjarese, javanese",
+    "threads": 6
+   },
+   "steps": 127,
+   "pairs_shown": 4000,
+   "valid_history": [
+    {
+     "step": 0,
+     "epoch": 0.0,
+     "valid_top1": 0.838,
+     "valid_loss": 3.0794
+    },
+    {
+     "step": 31,
+     "epoch": 0.49,
+     "valid_top1": 0.9615,
+     "valid_loss": 0.1928
+    },
+    {
+     "step": 62,
+     "epoch": 0.98,
+     "valid_top1": 0.983,
+     "valid_loss": 0.0952
+    },
+    {
+     "step": 93,
+     "epoch": 1.48,
+     "valid_top1": 0.9845,
+     "valid_loss": 0.0803
+    },
+    {
+     "step": 124,
+     "epoch": 1.97,
+     "valid_top1": 0.9885,
+     "valid_loss": 0.0679
+    },
+    {
+     "step": 127,
+     "epoch": 2.0,
+     "valid_top1": 0.9885,
+     "valid_loss": 0.0679
+    }
+   ],
+   "kept": {
+    "step": 124,
+    "epoch": 1.97,
+    "valid_top1": 0.9885,
+    "valid_loss": 0.0679
+   },
+   "test": {
+    "n": 400,
+    "pairs": {
+     "indonesian": {
+      "balinese": 0.9925,
+      "buginese": 0.9525,
+      "banjarese": 0.9925,
+      "javanese": 1.0
+     },
+     "balinese": {
+      "indonesian": 0.9925,
+      "buginese": 0.8975,
+      "banjarese": 0.9575,
+      "javanese": 0.9825
+     },
+     "buginese": {
+      "indonesian": 0.9275,
+      "balinese": 0.88,
+      "banjarese": 0.865,
+      "javanese": 0.91
+     },
+     "banjarese": {
+      "indonesian": 0.9925,
+      "balinese": 0.9625,
+      "buginese": 0.905,
+      "javanese": 0.975
+     },
+     "javanese": {
+      "indonesian": 1.0,
+      "balinese": 0.98,
+      "buginese": 0.905,
+      "banjarese": 0.975
+     }
+    },
+    "summary": {
+     "mean_local_to_indonesian": 0.9781,
+     "mean_indonesian_to_local": 0.9844,
+     "mean_local_to_local": 0.9329,
+     "mean_all_directions": 0.9523,
+     "buginese_to_indonesian": 0.9275,
+     "indonesian_to_buginese": 0.9525,
+     "mean_buginese_any_direction": 0.9053
+    }
+   },
+   "seconds_training": 997,
+   "seconds_total": 1166
+  }
+ },
+ "summary": {
+  "baseline": {
+   "pairs": {
+    "indonesian": {
+     "balinese": 0.8275,
+     "buginese": 0.545,
+     "banjarese": 0.9025,
+     "javanese": 0.9075
+    },
+    "balinese": {
+     "indonesian": 0.82,
+     "buginese": 0.705,
+     "banjarese": 0.87,
+     "javanese": 0.945
+    },
+    "buginese": {
+     "indonesian": 0.3675,
+     "balinese": 0.585,
+     "banjarese": 0.5025,
+     "javanese": 0.6225
+    },
+    "banjarese": {
+     "indonesian": 0.905,
+     "balinese": 0.8725,
+     "buginese": 0.6325,
+     "javanese": 0.9475
+    },
+    "javanese": {
+     "indonesian": 0.87,
+     "balinese": 0.92,
+     "buginese": 0.7025,
+     "banjarese": 0.93
+    }
+   },
+   "summary": {
+    "mean_local_to_indonesian": 0.7406,
+    "mean_indonesian_to_local": 0.7956,
+    "mean_local_to_local": 0.7696,
+    "mean_all_directions": 0.769,
+    "buginese_to_indonesian": 0.3675,
+    "indonesian_to_buginese": 0.545,
+    "mean_buginese_any_direction": 0.5828
+   },
+   "reproduces_language_eval_json": true
+  },
+  "main_all_four_languages": {
+   "runs": [
+    "main-seed0",
+    "main-seed1",
+    "main-seed2"
+   ],
+   "pairs": {
+    "indonesian": {
+     "balinese": {
+      "mean": 0.99,
+      "min": 0.9875,
+      "max": 0.9925,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.9475,
+      "min": 0.945,
+      "max": 0.95,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.9925,
+      "min": 0.99,
+      "max": 0.995,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "runs": 3
+     }
+    },
+    "balinese": {
+     "indonesian": {
+      "mean": 0.9892,
+      "min": 0.9875,
+      "max": 0.99,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.91,
+      "min": 0.91,
+      "max": 0.91,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.9608,
+      "min": 0.9525,
+      "max": 0.9675,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 0.9833,
+      "min": 0.98,
+      "max": 0.9875,
+      "runs": 3
+     }
+    },
+    "buginese": {
+     "indonesian": {
+      "mean": 0.93,
+      "min": 0.9275,
+      "max": 0.9325,
+      "runs": 3
+     },
+     "balinese": {
+      "mean": 0.8992,
+      "min": 0.8925,
+      "max": 0.9025,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.8892,
+      "min": 0.8775,
+      "max": 0.905,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 0.9208,
+      "min": 0.9175,
+      "max": 0.925,
+      "runs": 3
+     }
+    },
+    "banjarese": {
+     "indonesian": {
+      "mean": 0.9933,
+      "min": 0.9925,
+      "max": 0.995,
+      "runs": 3
+     },
+     "balinese": {
+      "mean": 0.9592,
+      "min": 0.955,
+      "max": 0.965,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.9067,
+      "min": 0.9,
+      "max": 0.9125,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 0.9833,
+      "min": 0.98,
+      "max": 0.985,
+      "runs": 3
+     }
+    },
+    "javanese": {
+     "indonesian": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "runs": 3
+     },
+     "balinese": {
+      "mean": 0.9892,
+      "min": 0.9875,
+      "max": 0.9925,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.9283,
+      "min": 0.9225,
+      "max": 0.935,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.9833,
+      "min": 0.9825,
+      "max": 0.985,
+      "runs": 3
+     }
+    }
+   },
+   "summary": {
+    "mean_local_to_indonesian": {
+     "mean": 0.9781,
+     "min": 0.9775,
+     "max": 0.9788,
+     "runs": 3
+    },
+    "mean_indonesian_to_local": {
+     "mean": 0.9825,
+     "min": 0.9819,
+     "max": 0.9831,
+     "runs": 3
+    },
+    "mean_local_to_local": {
+     "mean": 0.9428,
+     "min": 0.9408,
+     "max": 0.944,
+     "runs": 3
+    },
+    "mean_all_directions": {
+     "mean": 0.9578,
+     "min": 0.9566,
+     "max": 0.9585,
+     "runs": 3
+    },
+    "buginese_to_indonesian": {
+     "mean": 0.93,
+     "min": 0.9275,
+     "max": 0.9325,
+     "runs": 3
+    },
+    "indonesian_to_buginese": {
+     "mean": 0.9475,
+     "min": 0.945,
+     "max": 0.95,
+     "runs": 3
+    },
+    "mean_buginese_any_direction": {
+     "mean": 0.9165,
+     "min": 0.9147,
+     "max": 0.9178,
+     "runs": 3
+    }
+   }
+  },
+  "held_out_no_buginese": {
+   "runs": [
+    "no-buginese-seed0",
+    "no-buginese-seed1",
+    "no-buginese-seed2"
+   ],
+   "pairs": {
+    "indonesian": {
+     "balinese": {
+      "mean": 0.985,
+      "min": 0.9825,
+      "max": 0.99,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.8442,
+      "min": 0.83,
+      "max": 0.8525,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.9908,
+      "min": 0.99,
+      "max": 0.9925,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 0.9983,
+      "min": 0.9975,
+      "max": 1.0,
+      "runs": 3
+     }
+    },
+    "balinese": {
+     "indonesian": {
+      "mean": 0.9842,
+      "min": 0.9825,
+      "max": 0.985,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.8292,
+      "min": 0.825,
+      "max": 0.8375,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.9583,
+      "min": 0.955,
+      "max": 0.96,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 0.9783,
+      "min": 0.9775,
+      "max": 0.98,
+      "runs": 3
+     }
+    },
+    "buginese": {
+     "indonesian": {
+      "mean": 0.8575,
+      "min": 0.85,
+      "max": 0.865,
+      "runs": 3
+     },
+     "balinese": {
+      "mean": 0.82,
+      "min": 0.81,
+      "max": 0.83,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.7867,
+      "min": 0.7775,
+      "max": 0.795,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 0.8325,
+      "min": 0.8,
+      "max": 0.865,
+      "runs": 3
+     }
+    },
+    "banjarese": {
+     "indonesian": {
+      "mean": 0.9908,
+      "min": 0.99,
+      "max": 0.9925,
+      "runs": 3
+     },
+     "balinese": {
+      "mean": 0.9517,
+      "min": 0.9475,
+      "max": 0.955,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.8092,
+      "min": 0.79,
+      "max": 0.8325,
+      "runs": 3
+     },
+     "javanese": {
+      "mean": 0.9808,
+      "min": 0.98,
+      "max": 0.9825,
+      "runs": 3
+     }
+    },
+    "javanese": {
+     "indonesian": {
+      "mean": 0.9992,
+      "min": 0.9975,
+      "max": 1.0,
+      "runs": 3
+     },
+     "balinese": {
+      "mean": 0.9742,
+      "min": 0.97,
+      "max": 0.9775,
+      "runs": 3
+     },
+     "buginese": {
+      "mean": 0.8442,
+      "min": 0.8325,
+      "max": 0.8525,
+      "runs": 3
+     },
+     "banjarese": {
+      "mean": 0.975,
+      "min": 0.9725,
+      "max": 0.9775,
+      "runs": 3
+     }
+    }
+   },
+   "summary": {
+    "mean_local_to_indonesian": {
+     "mean": 0.9579,
+     "min": 0.9556,
+     "max": 0.9606,
+     "runs": 3
+    },
+    "mean_indonesian_to_local": {
+     "mean": 0.9546,
+     "min": 0.95,
+     "max": 0.9587,
+     "runs": 3
+    },
+    "mean_local_to_local": {
+     "mean": 0.895,
+     "min": 0.891,
+     "max": 0.9021,
+     "runs": 3
+    },
+    "mean_all_directions": {
+     "mean": 0.9195,
+     "min": 0.9166,
+     "max": 0.9251,
+     "runs": 3
+    },
+    "buginese_to_indonesian": {
+     "mean": 0.8575,
+     "min": 0.85,
+     "max": 0.865,
+     "runs": 3
+    },
+    "indonesian_to_buginese": {
+     "mean": 0.8442,
+     "min": 0.83,
+     "max": 0.8525,
+     "runs": 3
+    },
+    "mean_buginese_any_direction": {
+     "mean": 0.8279,
+     "min": 0.8219,
+     "max": 0.8397,
+     "runs": 3
+    }
+   }
+  },
+  "buginese_data_size": {
+   "note": "top-1 on the 400 test sentences. One training seed per row. Smaller sets are nested inside larger ones.",
+   "buginese_only": {
+    "50": {
+     "buginese_to_indonesian": 0.8275,
+     "indonesian_to_buginese": 0.81,
+     "mean_buginese_any_direction": 0.7784,
+     "kept_step": 24,
+     "steps": 24,
+     "seconds_total": 493
+    },
+    "100": {
+     "buginese_to_indonesian": 0.8575,
+     "indonesian_to_buginese": 0.835,
+     "mean_buginese_any_direction": 0.8037,
+     "kept_step": 24,
+     "steps": 32,
+     "seconds_total": 465
+    },
+    "250": {
+     "buginese_to_indonesian": 0.8925,
+     "indonesian_to_buginese": 0.8675,
+     "mean_buginese_any_direction": 0.8363,
+     "kept_step": 32,
+     "steps": 32,
+     "seconds_total": 471
+    },
+    "500": {
+     "buginese_to_indonesian": 0.92,
+     "indonesian_to_buginese": 0.92,
+     "mean_buginese_any_direction": 0.8797,
+     "kept_step": 48,
+     "steps": 48,
+     "seconds_total": 620
+    }
+   },
+   "buginese_plus_other_three_languages": {
+    "0": {
+     "mean_local_to_indonesian": {
+      "mean": 0.9579,
+      "min": 0.9556,
+      "max": 0.9606,
+      "runs": 3
+     },
+     "mean_indonesian_to_local": {
+      "mean": 0.9546,
+      "min": 0.95,
+      "max": 0.9587,
+      "runs": 3
+     },
+     "mean_local_to_local": {
+      "mean": 0.895,
+      "min": 0.891,
+      "max": 0.9021,
+      "runs": 3
+     },
+     "mean_all_directions": {
+      "mean": 0.9195,
+      "min": 0.9166,
+      "max": 0.9251,
+      "runs": 3
+     },
+     "buginese_to_indonesian": {
+      "mean": 0.8575,
+      "min": 0.85,
+      "max": 0.865,
+      "runs": 3
+     },
+     "indonesian_to_buginese": {
+      "mean": 0.8442,
+      "min": 0.83,
+      "max": 0.8525,
+      "runs": 3
+     },
+     "mean_buginese_any_direction": {
+      "mean": 0.8279,
+      "min": 0.8219,
+      "max": 0.8397,
+      "runs": 3
+     }
+    },
+    "50": {
+     "buginese_to_indonesian": 0.9,
+     "indonesian_to_buginese": 0.8975,
+     "mean_buginese_any_direction": 0.8759,
+     "kept_step": 98,
+     "steps": 98,
+     "seconds_total": 1049
+    },
+    "100": {
+     "buginese_to_indonesian": 0.9075,
+     "indonesian_to_buginese": 0.9075,
+     "mean_buginese_any_direction": 0.8806,
+     "kept_step": 101,
+     "steps": 101,
+     "seconds_total": 1059
+    },
+    "250": {
+     "buginese_to_indonesian": 0.91,
+     "indonesian_to_buginese": 0.925,
+     "mean_buginese_any_direction": 0.8931,
+     "kept_step": 108,
+     "steps": 110,
+     "seconds_total": 1158
+    },
+    "500": {
+     "mean_local_to_indonesian": {
+      "mean": 0.9781,
+      "min": 0.9775,
+      "max": 0.9788,
+      "runs": 3
+     },
+     "mean_indonesian_to_local": {
+      "mean": 0.9825,
+      "min": 0.9819,
+      "max": 0.9831,
+      "runs": 3
+     },
+     "mean_local_to_local": {
+      "mean": 0.9428,
+      "min": 0.9408,
+      "max": 0.944,
+      "runs": 3
+     },
+     "mean_all_directions": {
+      "mean": 0.9578,
+      "min": 0.9566,
+      "max": 0.9585,
+      "runs": 3
+     },
+     "buginese_to_indonesian": {
+      "mean": 0.93,
+      "min": 0.9275,
+      "max": 0.9325,
+      "runs": 3
+     },
+     "indonesian_to_buginese": {
+      "mean": 0.9475,
+      "min": 0.945,
+      "max": 0.95,
+      "runs": 3
+     },
+     "mean_buginese_any_direction": {
+      "mean": 0.9165,
+      "min": 0.9147,
+      "max": 0.9178,
+      "runs": 3
+     }
+    }
+   }
+  },
+  "pairs_ablation": {
+   "local_with_indonesian_only_seed0": {
+    "n": 400,
+    "pairs": {
+     "indonesian": {
+      "balinese": 0.9925,
+      "buginese": 0.9525,
+      "banjarese": 0.9925,
+      "javanese": 1.0
+     },
+     "balinese": {
+      "indonesian": 0.9925,
+      "buginese": 0.8975,
+      "banjarese": 0.9575,
+      "javanese": 0.9825
+     },
+     "buginese": {
+      "indonesian": 0.9275,
+      "balinese": 0.88,
+      "banjarese": 0.865,
+      "javanese": 0.91
+     },
+     "banjarese": {
+      "indonesian": 0.9925,
+      "balinese": 0.9625,
+      "buginese": 0.905,
+      "javanese": 0.975
+     },
+     "javanese": {
+      "indonesian": 1.0,
+      "balinese": 0.98,
+      "buginese": 0.905,
+      "banjarese": 0.975
+     }
+    },
+    "summary": {
+     "mean_local_to_indonesian": 0.9781,
+     "mean_indonesian_to_local": 0.9844,
+     "mean_local_to_local": 0.9329,
+     "mean_all_directions": 0.9523,
+     "buginese_to_indonesian": 0.9275,
+     "indonesian_to_buginese": 0.9525,
+     "mean_buginese_any_direction": 0.9053
+    }
+   },
+   "local_with_indonesian_and_local_with_local_seed0": {
+    "n": 400,
+    "pairs": {
+     "indonesian": {
+      "balinese": 0.99,
+      "buginese": 0.95,
+      "banjarese": 0.9925,
+      "javanese": 1.0
+     },
+     "balinese": {
+      "indonesian": 0.99,
+      "buginese": 0.91,
+      "banjarese": 0.9675,
+      "javanese": 0.9825
+     },
+     "buginese": {
+      "indonesian": 0.9275,
+      "balinese": 0.9025,
+      "banjarese": 0.8775,
+      "javanese": 0.92
+     },
+     "banjarese": {
+      "indonesian": 0.9925,
+      "balinese": 0.965,
+      "buginese": 0.9125,
+      "javanese": 0.98
+     },
+     "javanese": {
+      "indonesian": 1.0,
+      "balinese": 0.9925,
+      "buginese": 0.935,
+      "banjarese": 0.9825
+     }
+    },
+    "summary": {
+     "mean_local_to_indonesian": 0.9775,
+     "mean_indonesian_to_local": 0.9831,
+     "mean_local_to_local": 0.944,
+     "mean_all_directions": 0.9585,
+     "buginese_to_indonesian": 0.9275,
+     "indonesian_to_buginese": 0.95,
+     "mean_buginese_any_direction": 0.9169
+    }
+   }
+  },
+  "reference_from_language_eval_json": {
+   "letters-only baseline": {
+    "pairs": {
+     "indonesian": {
+      "balinese": 0.985,
+      "buginese": 0.805,
+      "banjarese": 0.995,
+      "javanese": 0.9775
+     },
+     "balinese": {
+      "indonesian": 0.985,
+      "buginese": 0.78,
+      "banjarese": 0.945,
+      "javanese": 0.97
+     },
+     "buginese": {
+      "indonesian": 0.845,
+      "balinese": 0.7975,
+      "banjarese": 0.805,
+      "javanese": 0.7825
+     },
+     "banjarese": {
+      "indonesian": 0.995,
+      "balinese": 0.945,
+      "buginese": 0.7675,
+      "javanese": 0.9525
+     },
+     "javanese": {
+      "indonesian": 0.99,
+      "balinese": 0.9725,
+      "buginese": 0.765,
+      "banjarese": 0.955
+     }
+    },
+    "summary": {
+     "mean_local_to_indonesian": 0.9538,
+     "mean_indonesian_to_local": 0.9406,
+     "mean_local_to_local": 0.8698,
+     "mean_all_directions": 0.9007,
+     "buginese_to_indonesian": 0.845,
+     "indonesian_to_buginese": 0.805,
+     "mean_buginese_any_direction": 0.7934
+    }
+   },
+   "sentence-transformers/LaBSE": {
+    "pairs": {
+     "indonesian": {
+      "balinese": 0.9375,
+      "buginese": 0.5675,
+      "banjarese": 0.96,
+      "javanese": 1.0
+     },
+     "balinese": {
+      "indonesian": 0.98,
+      "buginese": 0.6775,
+      "banjarese": 0.9225,
+      "javanese": 0.9675
+     },
+     "buginese": {
+      "indonesian": 0.7,
+      "balinese": 0.685,
+      "banjarese": 0.685,
+      "javanese": 0.7025
+     },
+     "banjarese": {
+      "indonesian": 0.9875,
+      "balinese": 0.9125,
+      "buginese": 0.6475,
+      "javanese": 0.975
+     },
+     "javanese": {
+      "indonesian": 1.0,
+      "balinese": 0.9425,
+      "buginese": 0.6325,
+      "banjarese": 0.96
+     }
+    },
+    "summary": {
+     "mean_local_to_indonesian": 0.9169,
+     "mean_indonesian_to_local": 0.8662,
+     "mean_local_to_local": 0.8092,
+     "mean_all_directions": 0.8421,
+     "buginese_to_indonesian": 0.7,
+     "indonesian_to_buginese": 0.5675,
+     "mean_buginese_any_direction": 0.6622
+    }
+   },
+   "BAAI/bge-m3": {
+    "pairs": {
+     "indonesian": {
+      "balinese": 0.9425,
+      "buginese": 0.6475,
+      "banjarese": 0.9825,
+      "javanese": 0.9825
+     },
+     "balinese": {
+      "indonesian": 0.9825,
+      "buginese": 0.735,
+      "banjarese": 0.9425,
+      "javanese": 0.975
+     },
+     "buginese": {
+      "indonesian": 0.7675,
+      "balinese": 0.77,
+      "banjarese": 0.7525,
+      "javanese": 0.77
+     },
+     "banjarese": {
+      "indonesian": 0.9925,
+      "balinese": 0.9375,
+      "buginese": 0.6975,
+      "javanese": 0.9825
+     },
+     "javanese": {
+      "indonesian": 0.9925,
+      "balinese": 0.9625,
+      "buginese": 0.6875,
+      "banjarese": 0.98
+     }
+    },
+    "summary": {
+     "mean_local_to_indonesian": 0.9338,
+     "mean_indonesian_to_local": 0.8887,
+     "mean_local_to_local": 0.8494,
+     "mean_all_directions": 0.8741,
+     "buginese_to_indonesian": 0.7675,
+     "indonesian_to_buginese": 0.6475,
+     "mean_buginese_any_direction": 0.7284
+    }
+   }
+  }
+ },
+ "split_check": {
+  "rows": {
+   "train": 500,
+   "valid": 100,
+   "test": 400
+  },
+  "by_language": {
+   "indonesian": {
+    "exact_same_text_in_test_and_train_or_valid": 0,
+    "exact_same_text_in_train_and_valid": 0,
+    "repeated_text_inside_test": 0,
+    "closest_train_or_valid_sentence": {
+     "max_similarity": 0.574,
+     "median_similarity": 0.272,
+     "test_sentences_above_0.8": 0,
+     "test_sentences_above_0.6": 0
+    },
+    "closest_pairs_to_read": [
+     {
+      "similarity": 0.574,
+      "test": "Restoran ini sangat romantis dengan pemandangannya yang sangat indah di malam hari",
+      "train_or_valid": "Jika datang ke restoran ini sangat cocok pada sore dan malam hari, membawa pasangan untuk menikmati makan malam yang romantis dan pemandangan yang sangat menakjubkan"
+     },
+     {
+      "similarity": 0.562,
+      "test": "Mau marah saja aku sama indosat",
+      "train_or_valid": "Mau marah sama indosat, sudah dua hari sinyal begini banget"
+     },
+     {
+      "similarity": 0.547,
+      "test": "Saya cemburu tapi tidak bisa apa-apa",
+      "train_or_valid": "Cemburu itu rasanya tidak enak. Cemburu itu makan hati. Cemburu itu sakit, kalau tidak diungkapkan"
+     }
+    ]
+   },
+   "balinese": {
+    "exact_same_text_in_test_and_train_or_valid": 0,
+    "exact_same_text_in_train_and_valid": 0,
+    "repeated_text_inside_test": 0,
+    "closest_train_or_valid_sentence": {
+     "max_similarity": 0.605,
+     "median_similarity": 0.256,
+     "test_sentences_above_0.8": 0,
+     "test_sentences_above_0.6": 1
+    }
+   },
+   "buginese": {
+    "exact_same_text_in_test_and_train_or_valid": 0,
+    "exact_same_text_in_train_and_valid": 0,
+    "repeated_text_inside_test": 0,
+    "closest_train_or_valid_sentence": {
+     "max_similarity": 0.513,
+     "median_similarity": 0.278,
+     "test_sentences_above_0.8": 0,
+     "test_sentences_above_0.6": 0
+    }
+   },
+   "banjarese": {
+    "exact_same_text_in_test_and_train_or_valid": 0,
+    "exact_same_text_in_train_and_valid": 0,
+    "repeated_text_inside_test": 0,
+    "closest_train_or_valid_sentence": {
+     "max_similarity": 0.572,
+     "median_similarity": 0.277,
+     "test_sentences_above_0.8": 0,
+     "test_sentences_above_0.6": 0
+    }
+   },
+   "javanese": {
+    "exact_same_text_in_test_and_train_or_valid": 0,
+    "exact_same_text_in_train_and_valid": 0,
+    "repeated_text_inside_test": 0,
+    "closest_train_or_valid_sentence": {
+     "max_similarity": 0.566,
+     "median_similarity": 0.26,
+     "test_sentences_above_0.8": 0,
+     "test_sentences_above_0.6": 0
+    }
+   }
+  }
+ },
+ "about": {
+  "what": "Fine-tuning multilingual-e5-small on NusaX parallel sentences. See docs/finetune.md.",
+  "base_model": "intfloat/multilingual-e5-small",
+  "metric": "top-1 retrieval among the 400 NusaX test sentences, same code as core/evaluate_languages.py",
+  "train_valid_test_rows": {
+   "train": 500,
+   "valid": 100,
+   "test": 400
+  },
+  "target_languages": [
+   "balinese",
+   "buginese",
+   "banjarese",
+   "javanese"
+  ],
+  "other_nusax_languages_used_for_training": "none",
+  "learning_rate_choice": "5e-5 was picked over 2e-5 in a short trial that looked at VALID only",
+  "seconds_all_runs_added_up": 14000,
+  "hardware": "one laptop CPU, no GPU"
+ },
+ "out_of_domain": {
+  "what": "65 made-up sample entries about waste, in Balinese, Banjarese, Sasak, Buginese and Makassarese, each with its writer's own Indonesian version. Not NusaX, not reviews. A sanity check, not a score.",
+  "entries_by_language": {
+   "balinese": 22,
+   "banjarese": 14,
+   "buginese": 8,
+   "makassarese": 8,
+   "sasak": 13
+  },
+  "results": {
+   "letters-only baseline": {
+    "own_translation_local_to_indonesian": {
+     "all": {
+      "right": 61,
+      "of": 65
+     },
+     "balinese": {
+      "right": 22,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 5,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 7,
+      "of": 8
+     },
+     "sasak": {
+      "right": 13,
+      "of": 13
+     }
+    },
+    "own_translation_indonesian_to_local": {
+     "all": {
+      "right": 55,
+      "of": 65
+     },
+     "balinese": {
+      "right": 21,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 2,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 5,
+      "of": 8
+     },
+     "sasak": {
+      "right": 13,
+      "of": 13
+     }
+    }
+   },
+   "multilingual-e5-small, untouched": {
+    "own_translation_local_to_indonesian": {
+     "all": {
+      "right": 53,
+      "of": 65
+     },
+     "balinese": {
+      "right": 19,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 5,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 3,
+      "of": 8
+     },
+     "sasak": {
+      "right": 12,
+      "of": 13
+     }
+    },
+    "own_translation_indonesian_to_local": {
+     "all": {
+      "right": 47,
+      "of": 65
+     },
+     "balinese": {
+      "right": 19,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 2,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 1,
+      "of": 8
+     },
+     "sasak": {
+      "right": 11,
+      "of": 13
+     }
+    },
+    "sorting_no_thresholds": {
+     "original_text_only": {
+      "right": 31,
+      "of": 62
+     },
+     "writers_indonesian_only": {
+      "right": 51,
+      "of": 62
+     },
+     "mix_as_in_build": {
+      "right": 50,
+      "of": 62
+     }
+    },
+    "full_grouping_build_py": {
+     "placed_as_intended": 46,
+     "held_back_as_lone": 10,
+     "misplaced_but_flagged": 8,
+     "misplaced_no_flag": 1,
+     "of": 65
+    }
+   },
+   "fine-tuned: main-seed0": {
+    "own_translation_local_to_indonesian": {
+     "all": {
+      "right": 59,
+      "of": 65
+     },
+     "balinese": {
+      "right": 21,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 13,
+      "of": 14
+     },
+     "buginese": {
+      "right": 5,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 8,
+      "of": 8
+     },
+     "sasak": {
+      "right": 12,
+      "of": 13
+     }
+    },
+    "own_translation_indonesian_to_local": {
+     "all": {
+      "right": 58,
+      "of": 65
+     },
+     "balinese": {
+      "right": 22,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 5,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 7,
+      "of": 8
+     },
+     "sasak": {
+      "right": 10,
+      "of": 13
+     }
+    },
+    "sorting_no_thresholds": {
+     "original_text_only": {
+      "right": 28,
+      "of": 62
+     },
+     "writers_indonesian_only": {
+      "right": 34,
+      "of": 62
+     },
+     "mix_as_in_build": {
+      "right": 36,
+      "of": 62
+     }
+    },
+    "full_grouping_build_py": {
+     "placed_as_intended": 30,
+     "held_back_as_lone": 15,
+     "misplaced_but_flagged": 6,
+     "misplaced_no_flag": 14,
+     "of": 65
+    }
+   },
+   "fine-tuned: main-seed1": {
+    "own_translation_local_to_indonesian": {
+     "all": {
+      "right": 58,
+      "of": 65
+     },
+     "balinese": {
+      "right": 20,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 13,
+      "of": 14
+     },
+     "buginese": {
+      "right": 5,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 7,
+      "of": 8
+     },
+     "sasak": {
+      "right": 13,
+      "of": 13
+     }
+    },
+    "own_translation_indonesian_to_local": {
+     "all": {
+      "right": 59,
+      "of": 65
+     },
+     "balinese": {
+      "right": 22,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 6,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 6,
+      "of": 8
+     },
+     "sasak": {
+      "right": 11,
+      "of": 13
+     }
+    },
+    "sorting_no_thresholds": {
+     "original_text_only": {
+      "right": 29,
+      "of": 62
+     },
+     "writers_indonesian_only": {
+      "right": 31,
+      "of": 62
+     },
+     "mix_as_in_build": {
+      "right": 31,
+      "of": 62
+     }
+    },
+    "full_grouping_build_py": {
+     "placed_as_intended": 29,
+     "held_back_as_lone": 12,
+     "misplaced_but_flagged": 11,
+     "misplaced_no_flag": 13,
+     "of": 65
+    }
+   },
+   "fine-tuned: main-seed2": {
+    "own_translation_local_to_indonesian": {
+     "all": {
+      "right": 64,
+      "of": 65
+     },
+     "balinese": {
+      "right": 22,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 13,
+      "of": 14
+     },
+     "buginese": {
+      "right": 8,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 8,
+      "of": 8
+     },
+     "sasak": {
+      "right": 13,
+      "of": 13
+     }
+    },
+    "own_translation_indonesian_to_local": {
+     "all": {
+      "right": 55,
+      "of": 65
+     },
+     "balinese": {
+      "right": 22,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 5,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 5,
+      "of": 8
+     },
+     "sasak": {
+      "right": 9,
+      "of": 13
+     }
+    },
+    "sorting_no_thresholds": {
+     "original_text_only": {
+      "right": 28,
+      "of": 62
+     },
+     "writers_indonesian_only": {
+      "right": 38,
+      "of": 62
+     },
+     "mix_as_in_build": {
+      "right": 37,
+      "of": 62
+     }
+    },
+    "full_grouping_build_py": {
+     "placed_as_intended": 32,
+     "held_back_as_lone": 12,
+     "misplaced_but_flagged": 12,
+     "misplaced_no_flag": 9,
+     "of": 65
+    }
+   },
+   "fine-tuned: no-buginese-seed0": {
+    "own_translation_local_to_indonesian": {
+     "all": {
+      "right": 61,
+      "of": 65
+     },
+     "balinese": {
+      "right": 22,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 13,
+      "of": 14
+     },
+     "buginese": {
+      "right": 6,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 7,
+      "of": 8
+     },
+     "sasak": {
+      "right": 13,
+      "of": 13
+     }
+    },
+    "own_translation_indonesian_to_local": {
+     "all": {
+      "right": 54,
+      "of": 65
+     },
+     "balinese": {
+      "right": 21,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 4,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 5,
+      "of": 8
+     },
+     "sasak": {
+      "right": 10,
+      "of": 13
+     }
+    },
+    "sorting_no_thresholds": {
+     "original_text_only": {
+      "right": 34,
+      "of": 62
+     },
+     "writers_indonesian_only": {
+      "right": 43,
+      "of": 62
+     },
+     "mix_as_in_build": {
+      "right": 41,
+      "of": 62
+     }
+    },
+    "full_grouping_build_py": {
+     "placed_as_intended": 39,
+     "held_back_as_lone": 9,
+     "misplaced_but_flagged": 5,
+     "misplaced_no_flag": 12,
+     "of": 65
+    }
+   },
+   "BAAI/bge-m3 (used by the reader today)": {
+    "own_translation_local_to_indonesian": {
+     "all": {
+      "right": 61,
+      "of": 65
+     },
+     "balinese": {
+      "right": 22,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 6,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 6,
+      "of": 8
+     },
+     "sasak": {
+      "right": 13,
+      "of": 13
+     }
+    },
+    "own_translation_indonesian_to_local": {
+     "all": {
+      "right": 50,
+      "of": 65
+     },
+     "balinese": {
+      "right": 21,
+      "of": 22
+     },
+     "banjarese": {
+      "right": 14,
+      "of": 14
+     },
+     "buginese": {
+      "right": 3,
+      "of": 8
+     },
+     "makassarese": {
+      "right": 2,
+      "of": 8
+     },
+     "sasak": {
+      "right": 10,
+      "of": 13
+     }
+    },
+    "sorting_no_thresholds": {
+     "original_text_only": {
+      "right": 43,
+      "of": 62
+     },
+     "writers_indonesian_only": {
+      "right": 56,
+      "of": 62
+     },
+     "mix_as_in_build": {
+      "right": 56,
+      "of": 62
+     }
+    },
+    "full_grouping_build_py": {
+     "placed_as_intended": 57,
+     "held_back_as_lone": 3,
+     "misplaced_but_flagged": 3,
+     "misplaced_no_flag": 2,
+     "of": 65
+    }
+   }
+  },
+  "part_way_models": {
+   "what": "weights mixed between the untouched model (share 0) and main-seed0 (share 1). Looked at after the fact on TEST and on the sample entries. Not selected on VALID.",
+   "by_share_of_fine_tuned_weights": {
+    "0.25": {
+     "nusax_test_summary": {
+      "mean_local_to_indonesian": 0.9381,
+      "mean_indonesian_to_local": 0.94,
+      "mean_local_to_local": 0.8694,
+      "mean_all_directions": 0.8972,
+      "buginese_to_indonesian": 0.79,
+      "indonesian_to_buginese": 0.805,
+      "mean_buginese_any_direction": 0.7872
+     },
+     "own_translation_local_to_indonesian": {
+      "all": {
+       "right": 61,
+       "of": 65
+      },
+      "balinese": {
+       "right": 21,
+       "of": 22
+      },
+      "banjarese": {
+       "right": 14,
+       "of": 14
+      },
+      "buginese": {
+       "right": 6,
+       "of": 8
+      },
+      "makassarese": {
+       "right": 7,
+       "of": 8
+      },
+      "sasak": {
+       "right": 13,
+       "of": 13
+      }
+     },
+     "own_translation_indonesian_to_local": {
+      "all": {
+       "right": 51,
+       "of": 65
+      },
+      "balinese": {
+       "right": 20,
+       "of": 22
+      },
+      "banjarese": {
+       "right": 14,
+       "of": 14
+      },
+      "buginese": {
+       "right": 4,
+       "of": 8
+      },
+      "makassarese": {
+       "right": 3,
+       "of": 8
+      },
+      "sasak": {
+       "right": 10,
+       "of": 13
+      }
+     },
+     "sorting_no_thresholds": {
+      "original_text_only": {
+       "right": 33,
+       "of": 62
+      },
+      "writers_indonesian_only": {
+       "right": 47,
+       "of": 62
+      },
+      "mix_as_in_build": {
+       "right": 48,
+       "of": 62
+      }
+     },
+     "full_grouping_build_py": {
+      "placed_as_intended": 50,
+      "held_back_as_lone": 4,
+      "misplaced_but_flagged": 9,
+      "misplaced_no_flag": 2,
+      "of": 65
+     }
+    },
+    "0.5": {
+     "nusax_test_summary": {
+      "mean_local_to_indonesian": 0.97,
+      "mean_indonesian_to_local": 0.9669,
+      "mean_local_to_local": 0.9117,
+      "mean_all_directions": 0.9344,
+      "buginese_to_indonesian": 0.9,
+      "indonesian_to_buginese": 0.895,
+      "mean_buginese_any_direction": 0.8672
+     },
+     "own_translation_local_to_indonesian": {
+      "all": {
+       "right": 59,
+       "of": 65
+      },
+      "balinese": {
+       "right": 21,
+       "of": 22
+      },
+      "banjarese": {
+       "right": 13,
+       "of": 14
+      },
+      "buginese": {
+       "right": 5,
+       "of": 8
+      },
+      "makassarese": {
+       "right": 7,
+       "of": 8
+      },
+      "sasak": {
+       "right": 13,
+       "of": 13
+      }
+     },
+     "own_translation_indonesian_to_local": {
+      "all": {
+       "right": 54,
+       "of": 65
+      },
+      "balinese": {
+       "right": 20,
+       "of": 22
+      },
+      "banjarese": {
+       "right": 14,
+       "of": 14
+      },
+      "buginese": {
+       "right": 5,
+       "of": 8
+      },
+      "makassarese": {
+       "right": 5,
+       "of": 8
+      },
+      "sasak": {
+       "right": 10,
+       "of": 13
+      }
+     },
+     "sorting_no_thresholds": {
+      "original_text_only": {
+       "right": 28,
+       "of": 62
+      },
+      "writers_indonesian_only": {
+       "right": 43,
+       "of": 62
+      },
+      "mix_as_in_build": {
+       "right": 45,
+       "of": 62
+      }
+     },
+     "full_grouping_build_py": {
+      "placed_as_intended": 46,
+      "held_back_as_lone": 4,
+      "misplaced_but_flagged": 9,
+      "misplaced_no_flag": 6,
+      "of": 65
+     }
+    },
+    "0.75": {
+     "nusax_test_summary": {
+      "mean_local_to_indonesian": 0.9775,
+      "mean_indonesian_to_local": 0.9794,
+      "mean_local_to_local": 0.9331,
+      "mean_all_directions": 0.9513,
+      "buginese_to_indonesian": 0.9275,
+      "indonesian_to_buginese": 0.9375,
+      "mean_buginese_any_direction": 0.9034
+     },
+     "own_translation_local_to_indonesian": {
+      "all": {
+       "right": 59,
+       "of": 65
+      },
+      "balinese": {
+       "right": 21,
+       "of": 22
+      },
+      "banjarese": {
+       "right": 13,
+       "of": 14
+      },
+      "buginese": {
+       "right": 5,
+       "of": 8
+      },
+      "makassarese": {
+       "right": 7,
+       "of": 8
+      },
+      "sasak": {
+       "right": 13,
+       "of": 13
+      }
+     },
+     "own_translation_indonesian_to_local": {
+      "all": {
+       "right": 56,
+       "of": 65
+      },
+      "balinese": {
+       "right": 22,
+       "of": 22
+      },
+      "banjarese": {
+       "right": 14,
+       "of": 14
+      },
+      "buginese": {
+       "right": 5,
+       "of": 8
+      },
+      "makassarese": {
+       "right": 6,
+       "of": 8
+      },
+      "sasak": {
+       "right": 9,
+       "of": 13
+      }
+     },
+     "sorting_no_thresholds": {
+      "original_text_only": {
+       "right": 28,
+       "of": 62
+      },
+      "writers_indonesian_only": {
+       "right": 41,
+       "of": 62
+      },
+      "mix_as_in_build": {
+       "right": 40,
+       "of": 62
+      }
+     },
+     "full_grouping_build_py": {
+      "placed_as_intended": 37,
+      "held_back_as_lone": 10,
+      "misplaced_but_flagged": 7,
+      "misplaced_no_flag": 11,
+      "of": 65
+     }
+    }
+   }
   }
  }
 }

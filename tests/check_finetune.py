@@ -85,6 +85,14 @@ if ood:
                  f"{cell(so['mix_as_in_build']):>10s}  {fg['placed_as_intended']} as intended, "
                  f"{fg['held_back_as_lone']} lone, {fg['misplaced_but_flagged']} flagged, {fg['misplaced_no_flag']} wrong"
                  if so else ""))
+    part = ood.get("part_way_models")
+    if part:
+        print("  Part-way models (share of fine-tuned weights; looked at after the fact, not picked on VALID):")
+        for share, r in part["by_share_of_fine_tuned_weights"].items():
+            so, fg, own = r["sorting_no_thresholds"], r["full_grouping_build_py"], r["own_translation_local_to_indonesian"]["all"]
+            print(f"    share {share:5s} NusaX bug to ind {pct(r['nusax_test_summary']['buginese_to_indonesian'])}  "
+                  f"own translation {own['right']}/{own['of']}  sort: Indonesian {so['writers_indonesian_only']['right']}/62  "
+                  f"sort: mix {so['mix_as_in_build']['right']}/62  full grouping {fg['placed_as_intended']} as intended")
 
 total = sum(r["seconds_total"] for r in runs.values())
 print(f"\n{len(runs)} runs, {total / 60:.0f} minutes of CPU wall time added up. Longest run: "

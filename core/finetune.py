@@ -303,7 +303,9 @@ def run(args):
 def save_run(name, result, out_path=OUT_PATH):
     """Add one run to the results file. Locked, so parallel runs do not clash."""
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    with open(str(out_path) + ".lock", "w") as lock:
+    lock_path = ROOT / "data/cache/finetune_eval.lock"
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(lock_path, "w") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         data = json.loads(out_path.read_text()) if out_path.exists() else {}
         data.setdefault("runs", {})[name] = result

@@ -22,7 +22,8 @@
  "pairs_per_language": 500,
  "held_out_bugis": [
   0.8575,
-  0.85
+  0.85,
+  0.865
  ],
  "curve": [
   {
@@ -54,5 +55,15 @@
  "bigger_models": {
   "BGE-M3": 0.7675,
   "LaBSE": 0.7
+ },
+ "sample_check": {
+  "n": 65,
+  "before_top1": 53,
+  "after_top1": 60,
+  "after_runs": [
+   59,
+   58,
+   64
+  ]
  }
 }
