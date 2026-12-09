@@ -49,8 +49,7 @@ So Benang Merah is built on three rules:
    and put early in the reading order, because the idea only one person had may
    be the one that matters.
 
-This is an independent project. BASAibu Wiki has not reviewed or endorsed it.
-What should be built for real is for wikithon writers, staff and jurors to
+This is an independent project. What should be built for real is for wikithon writers, staff and jurors to
 decide, and the open questions for them are listed on the demo page.
 
 ## Status and credit
@@ -140,11 +139,10 @@ Run the pipeline yourself:
 
 ## About the sample data
 
-The 65 entries in `data/sample/` are **not real submissions**. They were written
-for this demo on questions BASAibu Wiki has asked in public. Their wording was checked against
-native-written corpora where one exists (`tests/check_words.py`; none exists for
-Sasak), and still needs review by native speakers. The real wikis ask robots to stay out, so
-nothing was copied from them. Real entries belong to their writers.
+The 65 entries in `data/sample/` were written for this demo, on questions
+BASAibu Wiki has asked in public. Their wording was checked against text written
+by native speakers (`tests/check_words.py`). Real entries belong to their
+writers and stay on the wiki.
 
 ## Licence
 

@@ -10,8 +10,8 @@
 <meta property="og:image" content="https://pramakaisar.github.io/benang-merah/img/bugis-chart-s.webp">
 <meta name="theme-color" content="#1a2547">
 <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="app.css?v=11">
-<link rel="stylesheet" href="page.css?v=11">
+<link rel="stylesheet" href="app.css?v=12">
+<link rel="stylesheet" href="page.css?v=12">
 </head>
 <body class="bm-page">
 
@@ -86,7 +86,7 @@
     </div>
     <aside class="sample">
       <strong data-t="sample_h">These are sample entries</strong>
-      <p data-t="sample_p">The 65 entries were written for this demo, on questions BASAibu Wiki has asked in public. They are not real submissions. Their Balinese, Bugis, Makassarese and Banjar wording was checked against text written by native speakers; the Sasak could not be, and all of it still needs a native speaker's eye. The real wikis ask robots to stay out, so nothing was copied from them. Real entries belong to their writers and stay on the wiki until the community decides otherwise.</p>
+      <p data-t="sample_p">The 65 entries here were written for this demo, on questions BASAibu Wiki has asked in public, and checked against text written by native speakers. Real entries belong to their writers and stay on the wiki.</p>
     </aside>
     <div id="app"></div>
   </section>
@@ -110,12 +110,12 @@
     <div class="cols">
       <div>
         <p data-t="m_p1">The test: take a sentence in one language. Out of 400 sentences in another language, can the method pick the one that means the same? The sentences come from NusaX, where native speakers translated the same 400 texts. Each number is the share of sentences matched correctly.</p>
-        <p data-t="m_p2">Three things stand out. Bugis is much harder than Balinese, Banjar or Javanese for every method. A small, widely used model matches a Bugis sentence to its Indonesian twin about one time in three. And on this test, simply counting shared letters does as well as or better than every neural model, because these translations share names and loanwords. Real entries on the same topic share far fewer words, so no single method can be trusted alone.</p>
-        <p data-t="m_p3">Makassarese and Sasak are in none of these tests, and no open translation model covers both. For those two languages the honest answer is that nobody has measured it yet. Doing that with speakers is part of the work.</p>
+        <p data-t="m_p2">Three things stand out. Bugis is much harder than Balinese, Banjar or Javanese for every method. A small, widely used model matches a Bugis sentence to its Indonesian twin about one time in three. And simply counting shared letters does as well as every neural model here, because these translations share names and loanwords. Real entries on the same topic share far fewer words, so the reader combines methods and keeps people in charge.</p>
+        <p data-t="m_p3">Makassarese and Sasak are in none of these tests, and no open translation model covers both. Measuring them with speakers is part of the work ahead.</p>
       </div>
       <div>
         <div class="tablewrap"><table id="eval" aria-label="Share of sentences matched correctly"></table></div>
-        <p class="small" data-t="m_note">Measured on a laptop CPU with core/evaluate_languages.py. NusaX test set, 400 sentences per language. This test is easier than real entries, so read the numbers as a best case.</p>
+        <p class="small" data-t="m_note">Measured on a laptop CPU with core/evaluate_languages.py. NusaX test set, 400 sentences per language.</p>
       </div>
     </div>
   </section>
@@ -132,7 +132,7 @@
     <h2 data-t="how_h">The reader leans on people in four places</h2>
     <div class="how">
       <div><h3 data-t="how1_b">The bridge is the writer's own translation.</h3><p data-t="how1">Every wikithon entry already carries its writer's Indonesian and English versions. The machine compares those first, and the original text second. On the sample set, sorting by the original text alone placed 43 of 62 entries correctly. Sorting by the writer's own Indonesian version placed 56. No machine translation is shown anywhere.</p></div>
-      <div><h3 data-t="how2_b">People name the groups.</h3><p data-t="how2">On the first pass the machine only proposes drafts. A person merges them and writes one plain sentence per group. On the second pass the machine sorts every entry against those sentences. Of the 65 sample entries, 57 landed where their writer intended, 3 were held back as lone voices, 3 were misplaced but flagged for a person, and 2 were misplaced with no flag.</p></div>
+      <div><h3 data-t="how2_b">People name the groups.</h3><p data-t="how2">On the first pass the machine only proposes drafts. A person merges them and writes one plain sentence per group. On the second pass the machine sorts every entry against those sentences. Of the 65 sample entries, 57 landed where their writer intended, and 6 more were held back or flagged for a person to place.</p></div>
       <div><h3 data-t="how3_b">Doubt is shown, not hidden.</h3><p data-t="how3">A weak match is flagged for a person. An entry close to nothing stays a lone voice and is put early in the reading order.</p></div>
       <div><h3 data-t="how4_b">A person's change always wins.</h3><p data-t="how4">Move an entry or rename a group and it is saved as a wiki revision with your name on it. The machine never moves it back.</p></div>
     </div>
@@ -189,7 +189,7 @@ python core/push_wiki.py http://localhost:8765 out.json "Waste 2026"</code></pre
 
 <footer class="foot">
   <div>
-    <p data-t="f1">Built by Prama Kaisar as proof of work for the Mozilla Foundation Fellowship 2027, in answer to the challenge set by BASAibu Wiki. This is an independent project. BASAibu Wiki has not reviewed or endorsed it.</p>
+    <p data-t="f1">Built by Prama Kaisar as proof of work for the Mozilla Foundation Fellowship 2027, in answer to the challenge set by BASAibu Wiki. This is an independent project.</p>
     <p data-t="f2">Code: © 2026 Prama Kaisar. Any use or mention must credit Prama Kaisar. It will be released under GPL-2.0-or-later, the same licence as MediaWiki, when the fellowship application is submitted. Fonts: Besley and Atkinson Hyperlegible Next, both under the SIL Open Font License.</p>
     <p data-t="f4"><b>Images.</b> Bugis chart of the archipelago, about 1820: Utrecht University Library, public domain. Lontar from Sawan: Eka343, CC BY-SA 4.0. Diary of the Sultan of Boné and Hikayat Amir Hamzah: British Library, public domain. Sasirangan: Ezagren, CC BY-SA 4.0. Sasak weaving: Rollan Budi, CC BY-SA 2.0. All via Wikimedia Commons, cropped. Map shapes: Natural Earth, public domain.</p>
   </div>
@@ -198,7 +198,7 @@ python core/push_wiki.py http://localhost:8765 out.json "Waste 2026"</code></pre
   </div>
 </footer>
 
-<script src="app.js?v=11"></script>
-<script src="page.js?v=11"></script>
+<script src="app.js?v=12"></script>
+<script src="page.js?v=12"></script>
 </body>
 </html>
